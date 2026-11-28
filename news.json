@@ -1,29 +1,29 @@
 {
     "techmeme": [
         {
+            "title": "Trump-backed World Liberty's WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)",
+            "link": "https://www.techmeme.com/261128/p8#a261128p8",
+            "published": "Sat, 28 Nov 2026 12:25:00 -0500"
+        },
+        {
+            "title": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
+            "link": "https://www.techmeme.com/261128/p7#a261128p7",
+            "published": "Sat, 28 Nov 2026 11:15:03 -0500"
+        },
+        {
+            "title": "Q&A with Q.ANT CEO Michael F\u00f6rtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more (Joel Khalili/Wired)",
+            "link": "https://www.techmeme.com/261128/p6#a261128p6",
+            "published": "Sat, 28 Nov 2026 09:40:01 -0500"
+        },
+        {
+            "title": "Power operators are using sensors and software to dynamically adjust grid safety limits, boosting existing network capacity amid rising AI-driven energy demand (Martha Muir/Financial Times)",
+            "link": "https://www.techmeme.com/261128/p5#a261128p5",
+            "published": "Sat, 28 Nov 2026 07:40:01 -0500"
+        },
+        {
             "title": "A profile of Jensen Huang, whom longtime friends and associates say has an unrelenting ability to make the most of any situation, as he returns as Nvidia's CEO (Erich Schwartzel/Wall Street Journal)",
             "link": "https://www.techmeme.com/261128/p4#a261128p4",
             "published": "Sat, 28 Nov 2026 02:40:01 -0500"
-        },
-        {
-            "title": "Sweden-based Trustly, which lets merchants accept payments via bank transfers, raised $60M from Nordic Capital and others, taking its total funding to $450M+ (John Reynolds/Tech.eu)",
-            "link": "https://www.techmeme.com/261128/p3#a261128p3",
-            "published": "Sat, 28 Nov 2026 01:45:01 -0500"
-        },
-        {
-            "title": "COO Jen Wong says 80%+ of Reddit's monetization comes from logged-in users whose time on the site rises from 5 min/day in year one to 40 min/day by year five (Eleanor Pringle/Fortune)",
-            "link": "https://www.techmeme.com/261128/p2#a261128p2",
-            "published": "Sat, 28 Nov 2026 01:25:04 -0500"
-        },
-        {
-            "title": "Embo, which is developing world models for robotics trained on massive amounts of internet video, emerges from stealth with a $110M seed led by a16z (Embo)",
-            "link": "https://www.techmeme.com/261128/p1#a261128p1",
-            "published": "Sat, 28 Nov 2026 00:50:02 -0500"
-        },
-        {
-            "title": "Anthropic says Claude doesn't silently sabotage work and that some user reports reflect \"overcaution\", where Claude clings to self-imposed rules on long tasks (Edwin/@edwinarbus)",
-            "link": "https://www.techmeme.com/261127/p17#a261127p17",
-            "published": "Fri, 27 Nov 2026 22:35:05 -0500"
         }
     ],
     "source_1": [
@@ -57,7 +57,12 @@
         {
             "title": "Pensions and benefits services still down after 'cyber incident'",
             "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-            "published": "Sat, 28 Nov 2026 09:10:32 GMT"
+            "published": "Sat, 28 Nov 2026 16:01:09 GMT"
+        },
+        {
+            "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+            "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 28 Nov 2026 11:35:34 GMT"
         },
         {
             "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
@@ -73,11 +78,6 @@
             "title": "Asia made a big AI bet on Nvidia. What happens now?",
             "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
             "published": "Thu, 26 Nov 2026 23:08:12 GMT"
-        },
-        {
-            "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-            "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 26 Nov 2026 09:27:44 GMT"
         }
     ]
 }
