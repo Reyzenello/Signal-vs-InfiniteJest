@@ -1,29 +1,29 @@
 {
     "techmeme": [
         {
-            "title": "Report: AI companies accounted for 8%+ of new Manhattan office leasing in H1 2026, as the city's office market is on track for its strongest year since 2000 (Jane Margolies/New York Times)",
-            "link": "https://www.techmeme.com/261130/p3#a261130p3",
-            "published": "Mon, 30 Nov 2026 01:35:25 -0500"
+            "title": "Sources: Blackstone and Alphabet's neocloud Crux AI, which buys chips to lease compute, has approached banks about boosting an existing $22B loan to up to $29B (Bloomberg)",
+            "link": "https://www.techmeme.com/261130/p44#a261130p44",
+            "published": "Mon, 30 Nov 2026 15:55:08 -0500"
         },
         {
-            "title": "UAE-based fintech Ziina raised $52M led by Altos Ventures and Spice Expeditions at a $500M+ valuation for Middle East expansion and new banking product launches (Matthew Martin/Semafor)",
-            "link": "https://www.techmeme.com/261130/p2#a261130p2",
-            "published": "Mon, 30 Nov 2026 01:15:00 -0500"
+            "title": "Sources: GPU server sellers offer faster delivery and discounts, and some multiyear Nvidia GPU rental rates fell 20%+, amid US curbs on Chinese remote access (The Information)",
+            "link": "https://www.techmeme.com/261130/p43#a261130p43",
+            "published": "Mon, 30 Nov 2026 15:40:00 -0500"
         },
         {
-            "title": "A potential SpaceX-Tesla merger will likely face scrutiny in the EU and China, a major Tesla market where SpaceX's military contractor status may raise concerns (Wall Street Journal)",
-            "link": "https://www.techmeme.com/261130/p1#a261130p1",
-            "published": "Mon, 30 Nov 2026 00:55:00 -0500"
+            "title": "SpaceXSI renames the Cursor desktop app as Grok Build; the Grok Build TUI becomes its terminal companion, with Cursor's agent harness and third-party models (Grok)",
+            "link": "https://www.techmeme.com/261130/p42#a261130p42",
+            "published": "Mon, 30 Nov 2026 15:15:03 -0500"
         },
         {
-            "title": "South Korea's President Lee defends state support for the chip industry after the US cited chip oversupply risks and warned tariffs could rise from 15% to 25% (Yi Whan-woo/The Korea Times)",
-            "link": "https://www.techmeme.com/261129/p20#a261129p20",
-            "published": "Sun, 29 Nov 2026 23:15:00 -0500"
+            "title": "Sources: House GOP excluded the Intelligence Committee from Tuesday's closed-door Jensen Huang briefing, limiting it to Foreign Affairs and China Select panels (Axios)",
+            "link": "https://www.techmeme.com/261130/p41#a261130p41",
+            "published": "Mon, 30 Nov 2026 15:10:02 -0500"
         },
         {
-            "title": "Sources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027 (Juro Osawa/The Information)",
-            "link": "https://www.techmeme.com/261129/p19#a261129p19",
-            "published": "Sun, 29 Nov 2026 22:40:01 -0500"
+            "title": "OpenAI proposes principles to keep human control of superintelligence: evolving limits on how smart it can get relative to people and shared safety standards (OpenAI)",
+            "link": "https://www.techmeme.com/261130/p40#a261130p40",
+            "published": "Mon, 30 Nov 2026 14:10:03 -0500"
         }
     ],
     "source_1": [
@@ -48,16 +48,21 @@
             "published": "Tue, 24 Nov 2026 19:19:59 +0000"
         },
         {
-            "title": "A.I. Is His Wingman",
-            "link": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
-            "published": "Mon, 30 Nov 2026 02:41:43 +0000"
+            "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
+            "link": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+            "published": "Mon, 30 Nov 2026 20:04:36 +0000"
         }
     ],
     "source_2": [
         {
+            "title": "DWP cyber attack likely carried out using AI, says Burnham",
+            "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 18:23:03 GMT"
+        },
+        {
             "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
             "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-            "published": "Mon, 30 Nov 2026 06:02:15 GMT"
+            "published": "Mon, 30 Nov 2026 10:17:10 GMT"
         },
         {
             "title": "Pensions and benefits services still down after 'cyber incident'",
@@ -73,11 +78,6 @@
             "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
             "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
             "published": "Sat, 28 Nov 2026 01:30:50 GMT"
-        },
-        {
-            "title": "Why is there a shortage of 'wizard' elevator mechanics?",
-            "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-            "published": "Fri, 27 Nov 2026 00:02:19 GMT"
         }
     ]
 }
