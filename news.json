@@ -1,29 +1,29 @@
 {
     "techmeme": [
         {
-            "title": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
-            "link": "https://www.techmeme.com/261129/p15#a261129p15",
-            "published": "Sun, 29 Nov 2026 17:25:00 -0500"
+            "title": "Report: AI companies accounted for 8%+ of new Manhattan office leasing in H1 2026, as the city's office market is on track for its strongest year since 2000 (Jane Margolies/New York Times)",
+            "link": "https://www.techmeme.com/261130/p3#a261130p3",
+            "published": "Mon, 30 Nov 2026 01:35:25 -0500"
         },
         {
-            "title": "SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service (Luke Fountain/CNBC)",
-            "link": "https://www.techmeme.com/261129/p14#a261129p14",
-            "published": "Sun, 29 Nov 2026 14:55:02 -0500"
+            "title": "UAE-based fintech Ziina raised $52M led by Altos Ventures and Spice Expeditions at a $500M+ valuation for Middle East expansion and new banking product launches (Matthew Martin/Semafor)",
+            "link": "https://www.techmeme.com/261130/p2#a261130p2",
+            "published": "Mon, 30 Nov 2026 01:15:00 -0500"
         },
         {
-            "title": "A look at curbs on smart glasses like Meta's, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans (Matt Burgess/Wired)",
-            "link": "https://www.techmeme.com/261129/p13#a261129p13",
-            "published": "Sun, 29 Nov 2026 14:30:02 -0500"
+            "title": "A potential SpaceX-Tesla merger will likely face scrutiny in the EU and China, a major Tesla market where SpaceX's military contractor status may raise concerns (Wall Street Journal)",
+            "link": "https://www.techmeme.com/261130/p1#a261130p1",
+            "published": "Mon, 30 Nov 2026 00:55:00 -0500"
         },
         {
-            "title": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)",
-            "link": "https://www.techmeme.com/261129/p12#a261129p12",
-            "published": "Sun, 29 Nov 2026 13:50:01 -0500"
+            "title": "South Korea's President Lee defends state support for the chip industry after the US cited chip oversupply risks and warned tariffs could rise from 15% to 25% (Yi Whan-woo/The Korea Times)",
+            "link": "https://www.techmeme.com/261129/p20#a261129p20",
+            "published": "Sun, 29 Nov 2026 23:15:00 -0500"
         },
         {
-            "title": "Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late (The Information)",
-            "link": "https://www.techmeme.com/261129/p11#a261129p11",
-            "published": "Sun, 29 Nov 2026 13:10:00 -0500"
+            "title": "Sources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027 (Juro Osawa/The Information)",
+            "link": "https://www.techmeme.com/261129/p19#a261129p19",
+            "published": "Sun, 29 Nov 2026 22:40:01 -0500"
         }
     ],
     "source_1": [
@@ -50,10 +50,15 @@
         {
             "title": "A.I. Is His Wingman",
             "link": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
-            "published": "Sun, 29 Nov 2026 12:16:33 +0000"
+            "published": "Mon, 30 Nov 2026 02:41:43 +0000"
         }
     ],
     "source_2": [
+        {
+            "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+            "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 06:02:15 GMT"
+        },
         {
             "title": "Pensions and benefits services still down after 'cyber incident'",
             "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
@@ -73,11 +78,6 @@
             "title": "Why is there a shortage of 'wizard' elevator mechanics?",
             "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
             "published": "Fri, 27 Nov 2026 00:02:19 GMT"
-        },
-        {
-            "title": "Asia made a big AI bet on Nvidia. What happens now?",
-            "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 26 Nov 2026 23:08:12 GMT"
         }
     ]
 }
