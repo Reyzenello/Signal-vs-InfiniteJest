@@ -1,29 +1,29 @@
 {
     "techmeme": [
         {
-            "title": "Sources: Blackstone and Alphabet's neocloud Crux AI, which buys chips to lease compute, has approached banks about boosting an existing $22B loan to up to $29B (Bloomberg)",
-            "link": "https://www.techmeme.com/261130/p44#a261130p44",
-            "published": "Mon, 30 Nov 2026 15:55:08 -0500"
+            "title": "Internal docs: Megaspeed logged $13.3B across 110 contract approvals in 2024 and 2025 for export-controlled Nvidia hardware, including a $2.12B Alibaba deposit (Laurie Chen/Reuters)",
+            "link": "https://www.techmeme.com/261201/p11#a261201p11",
+            "published": "Tue, 01 Dec 2026 05:40:01 -0500"
         },
         {
-            "title": "Sources: GPU server sellers offer faster delivery and discounts, and some multiyear Nvidia GPU rental rates fell 20%+, amid US curbs on Chinese remote access (The Information)",
-            "link": "https://www.techmeme.com/261130/p43#a261130p43",
-            "published": "Mon, 30 Nov 2026 15:40:00 -0500"
+            "title": "Nvidia unveils Kyber Galaxy, a space-designed AI system that packs 72 Rubin GPUs and 36 Vera CPUs into a compact box, set to launch via SpaceX in 2027 (Kif Leswing/CNBC)",
+            "link": "https://www.techmeme.com/261201/p10#a261201p10",
+            "published": "Tue, 01 Dec 2026 05:15:02 -0500"
         },
         {
-            "title": "SpaceXSI renames the Cursor desktop app as Grok Build; the Grok Build TUI becomes its terminal companion, with Cursor's agent harness and third-party models (Grok)",
-            "link": "https://www.techmeme.com/261130/p42#a261130p42",
-            "published": "Mon, 30 Nov 2026 15:15:03 -0500"
+            "title": "At GTC in Washington, Nvidia touts new AI servers designed for space, a deal to have Foxconn make some systems in Houston, new AI safety software, and more (Bloomberg)",
+            "link": "https://www.techmeme.com/261201/p9#a261201p9",
+            "published": "Tue, 01 Dec 2026 05:10:02 -0500"
         },
         {
-            "title": "Sources: House GOP excluded the Intelligence Committee from Tuesday's closed-door Jensen Huang briefing, limiting it to Foreign Affairs and China Select panels (Axios)",
-            "link": "https://www.techmeme.com/261130/p41#a261130p41",
-            "published": "Mon, 30 Nov 2026 15:10:02 -0500"
+            "title": "Berlin-based Reonic, which uses AI to help solar and heat pump installers quote, design, and manage projects, raised a \u20ac40M+ Series B led by Lazard Elaia (John Reynolds/Tech.eu)",
+            "link": "https://www.techmeme.com/261201/p8#a261201p8",
+            "published": "Tue, 01 Dec 2026 04:15:00 -0500"
         },
         {
-            "title": "OpenAI proposes principles to keep human control of superintelligence: evolving limits on how smart it can get relative to people and shared safety standards (OpenAI)",
-            "link": "https://www.techmeme.com/261130/p40#a261130p40",
-            "published": "Mon, 30 Nov 2026 14:10:03 -0500"
+            "title": "France-based Quandela, which builds quantum computers using particles of light to encode information, raised \u20ac130M led by ALC Capital, Firgun, and Equans (Leo Marchandon/Reuters)",
+            "link": "https://www.techmeme.com/261201/p7#a261201p7",
+            "published": "Tue, 01 Dec 2026 04:01:39 -0500"
         }
     ],
     "source_1": [
@@ -48,12 +48,22 @@
             "published": "Tue, 24 Nov 2026 19:19:59 +0000"
         },
         {
-            "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
-            "link": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-            "published": "Mon, 30 Nov 2026 20:04:36 +0000"
+            "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+            "link": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+            "published": "Tue, 01 Dec 2026 10:04:04 +0000"
         }
     ],
     "source_2": [
+        {
+            "title": "How Nvidia became a money-making machine worth trillions",
+            "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 01 Dec 2026 10:22:28 GMT"
+        },
+        {
+            "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+            "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 01 Dec 2026 08:40:34 GMT"
+        },
         {
             "title": "DWP cyber attack likely carried out using AI, says Burnham",
             "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
@@ -68,16 +78,6 @@
             "title": "Pensions and benefits services still down after 'cyber incident'",
             "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
             "published": "Sat, 28 Nov 2026 16:01:09 GMT"
-        },
-        {
-            "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-            "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-            "published": "Sat, 28 Nov 2026 11:35:34 GMT"
-        },
-        {
-            "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-            "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-            "published": "Sat, 28 Nov 2026 01:30:50 GMT"
         }
     ]
 }
