@@ -1,29 +1,29 @@
 {
     "techmeme": [
         {
-            "title": "Sources: YouTube is in talks about selling its ads via outside ad tech platforms like Yahoo and The Trade Desk, possibly as early as Q1, amid slowing ad growth (The Information)",
-            "link": "https://www.techmeme.com/261204/p19#a261204p19",
-            "published": "Fri, 04 Dec 2026 11:20:32 -0500"
+            "title": "Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B (Bloomberg)",
+            "link": "https://www.techmeme.com/261204/p40#a261204p40",
+            "published": "Fri, 04 Dec 2026 18:25:02 -0500"
         },
         {
-            "title": "Sources: Chinese AI startups StepFun and Infinigence halted Hong Kong IPO plans as China reviews tech investments linked to Shanghai party chief Chen Jining (Reuters)",
-            "link": "https://www.techmeme.com/261204/p18#a261204p18",
-            "published": "Fri, 04 Dec 2026 10:50:21 -0500"
+            "title": "The US House Intelligence Committee says Jensen Huang will testify at a closed-door hearing on December 10 (CNBC)",
+            "link": "https://www.techmeme.com/261204/p39#a261204p39",
+            "published": "Fri, 04 Dec 2026 17:25:01 -0500"
         },
         {
-            "title": "Trump says he saw \"nothing criminal\" in Jensen Huang's testimony and wants the hearings to end, but whether Huang stays as CEO is \"up largely to the senators\" (Bloomberg)",
-            "link": "https://www.techmeme.com/261204/p17#a261204p17",
-            "published": "Fri, 04 Dec 2026 10:10:06 -0500"
+            "title": "Nvidia didn't file 10-Q after identifying \"material weaknesses in its internal control over financial reporting\"; it is investigating Ajay Puri's relationship (Anissa Gardizy/Wall Street Journal)",
+            "link": "https://www.techmeme.com/261204/p38#a261204p38",
+            "published": "Fri, 04 Dec 2026 17:20:57 -0500"
         },
         {
-            "title": "King Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development (Politico)",
-            "link": "https://www.techmeme.com/261204/p16#a261204p16",
-            "published": "Fri, 04 Dec 2026 09:40:03 -0500"
+            "title": "Sources: Jensen Huang's Q-level clearance was rescinded by the Energy Department's National Nuclear Security Agency shortly after he resigned as CEO (Jennifer Jacobs/CBS News)",
+            "link": "https://www.techmeme.com/261204/p37#a261204p37",
+            "published": "Fri, 04 Dec 2026 17:15:00 -0500"
         },
         {
-            "title": "Google plans to stop trusting CA keys using ECDSA P-256 in Chrome on March 15, 2027, citing post-quantum urgency; affected sites will need new certificates (Google)",
-            "link": "https://www.techmeme.com/261204/p15#a261204p15",
-            "published": "Fri, 04 Dec 2026 09:20:05 -0500"
+            "title": "Nvidia says it can't meet its 10-Q filing deadline and requested an SEC extension as its board probes Huang's relationships with staffers; NVDA closed down 7.8% (Jordan Novet/CNBC)",
+            "link": "https://www.techmeme.com/261204/p36#a261204p36",
+            "published": "Fri, 04 Dec 2026 17:06:59 -0500"
         }
     ],
     "source_1": [
@@ -35,12 +35,12 @@
         {
             "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
             "link": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
-            "published": "Fri, 04 Dec 2026 12:12:41 +0000"
+            "published": "Fri, 04 Dec 2026 17:15:03 +0000"
         },
         {
-            "title": "Taiwan Chip Giant\u2019s U.S. Factory In Spotlight Amid Global A.I. Contest",
+            "title": "Taiwan Chip Giant\u2019s U.S. Factory In the Spotlight Amid Global A.I. Contest",
             "link": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
-            "published": "Fri, 04 Dec 2026 15:08:25 +0000"
+            "published": "Fri, 04 Dec 2026 21:06:06 +0000"
         },
         {
             "title": "Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?",
@@ -55,9 +55,14 @@
     ],
     "source_2": [
         {
+            "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+            "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 21:14:42 GMT"
+        },
+        {
             "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
             "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-            "published": "Fri, 04 Dec 2026 13:17:20 GMT"
+            "published": "Fri, 04 Dec 2026 18:26:00 GMT"
         },
         {
             "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
@@ -73,11 +78,6 @@
             "title": "Bitcoin hits two-year low over AI encryption fears",
             "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
             "published": "Fri, 04 Dec 2026 10:09:32 GMT"
-        },
-        {
-            "title": "Why people see totally different social media comments",
-            "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-            "published": "Fri, 04 Dec 2026 00:14:54 GMT"
         }
     ]
 }
