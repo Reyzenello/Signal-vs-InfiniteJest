@@ -1,29 +1,29 @@
 {
     "techmeme": [
         {
+            "title": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)",
+            "link": "https://www.techmeme.com/261205/p15#a261205p15",
+            "published": "Sat, 05 Dec 2026 17:55:00 -0500"
+        },
+        {
+            "title": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
+            "link": "https://www.techmeme.com/261205/p14#a261205p14",
+            "published": "Sat, 05 Dec 2026 16:30:00 -0500"
+        },
+        {
+            "title": "Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors (Bloomberg)",
+            "link": "https://www.techmeme.com/261205/p13#a261205p13",
+            "published": "Sat, 05 Dec 2026 14:55:01 -0500"
+        },
+        {
+            "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
+            "link": "https://www.techmeme.com/261205/p12#a261205p12",
+            "published": "Sat, 05 Dec 2026 12:35:01 -0500"
+        },
+        {
             "title": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)",
             "link": "https://www.techmeme.com/261205/p11#a261205p11",
             "published": "Sat, 05 Dec 2026 11:45:01 -0500"
-        },
-        {
-            "title": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)",
-            "link": "https://www.techmeme.com/261205/p10#a261205p10",
-            "published": "Sat, 05 Dec 2026 11:01:44 -0500"
-        },
-        {
-            "title": "As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps (Jeanna Smialek/New York Times)",
-            "link": "https://www.techmeme.com/261205/p9#a261205p9",
-            "published": "Sat, 05 Dec 2026 10:30:00 -0500"
-        },
-        {
-            "title": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)",
-            "link": "https://www.techmeme.com/261205/p8#a261205p8",
-            "published": "Sat, 05 Dec 2026 07:05:00 -0500"
-        },
-        {
-            "title": "Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China (Bloomberg)",
-            "link": "https://www.techmeme.com/261205/p7#a261205p7",
-            "published": "Sat, 05 Dec 2026 03:05:01 -0500"
         }
     ],
     "source_1": [
@@ -55,6 +55,11 @@
     ],
     "source_2": [
         {
+            "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+            "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 20:56:26 GMT"
+        },
+        {
             "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
             "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
             "published": "Sat, 05 Dec 2026 10:59:40 GMT"
@@ -73,11 +78,6 @@
             "title": "The biggest revelations of Jensen Huang's week in Washington",
             "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
             "published": "Sat, 05 Dec 2026 02:08:26 GMT"
-        },
-        {
-            "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-            "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-            "published": "Fri, 04 Dec 2026 21:14:42 GMT"
         }
     ]
 }
