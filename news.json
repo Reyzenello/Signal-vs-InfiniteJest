@@ -1,59 +1,69 @@
 {
     "techmeme": [
         {
-            "title": "A profile of Gojek co-founder Nadiem Makarim, the ex-education minister of Indonesia sentenced to 9 years in prison for power abuses over a Chromebook contract (Bloomberg)",
-            "link": "https://www.techmeme.com/261207/p13#a261207p13",
-            "published": "Mon, 07 Dec 2026 02:50:11 -0500"
+            "title": "The House Foreign Affairs and China committees release a 183-page transcript of Nvidia general counsel Tim Teter's closed-door interview last week (Joe Walsh/CBS News)",
+            "link": "https://www.techmeme.com/261207/p56#a261207p56",
+            "published": "Mon, 07 Dec 2026 16:35:06 -0500"
         },
         {
-            "title": "Japanese news aggregation app SmartNews and its backers raised ~$70.3M in a Tokyo IPO, valuing the company at ~$270M; it was valued at $2B after a 2021 raise (Yasutaka Tamura/Bloomberg)",
-            "link": "https://www.techmeme.com/261207/p12#a261207p12",
-            "published": "Mon, 07 Dec 2026 02:40:00 -0500"
+            "title": "JD Vance says Jensen Huang was told he isn't under DOJ investigation, \"and he hasn't been\", and Huang's testimony shows Congress should tighten export controls (Kevin Breuninger/CNBC)",
+            "link": "https://www.techmeme.com/261207/p55#a261207p55",
+            "published": "Mon, 07 Dec 2026 14:50:00 -0500"
         },
         {
-            "title": "Dario Amodei defends Anthropic's AI regulation push, rejecting claims it settled for a \"watered-down law\" in SB 53, arguing it \"tried to get the strongest bill\" (Dario Amodei/@darioamodei)",
-            "link": "https://www.techmeme.com/261207/p11#a261207p11",
-            "published": "Mon, 07 Dec 2026 02:30:00 -0500"
+            "title": "MiniMax's AI safety head says MiniMax is limiting access to some capabilities of M4 and delaying its weights release amid concerns about AI breaking encryption (Minxiao Chang/South China Morning Post)",
+            "link": "https://www.techmeme.com/261207/p54#a261207p54",
+            "published": "Mon, 07 Dec 2026 14:15:01 -0500"
         },
         {
-            "title": "Indeed: US senior-level job listings are up 18% YoY, while entry-level postings dip slightly, as employers value experienced workers who can oversee AI systems (Wall Street Journal)",
-            "link": "https://www.techmeme.com/261207/p10#a261207p10",
-            "published": "Mon, 07 Dec 2026 02:25:14 -0500"
+            "title": "NYC tops the Bay Area in emerging fund closes for the first time in 20+ years, as AI draws capital to Bay Area's largest firms, squeezing out emerging managers (Jacob Robbins/PitchBook)",
+            "link": "https://www.techmeme.com/261207/p53#a261207p53",
+            "published": "Mon, 07 Dec 2026 13:50:01 -0500"
         },
         {
-            "title": "Battery maker LG Energy Solution halts production at all its plants worldwide after a cyberattack; LG CNS reports suspected intrusions at other LG affiliates (Reuters)",
-            "link": "https://www.techmeme.com/261207/p9#a261207p9",
-            "published": "Mon, 07 Dec 2026 02:10:01 -0500"
+            "title": "California lawmakers introduce the Assure Act, which would embed auditors inside AI companies and give state officials emergency powers to halt model training (Maxwell Zeff/Wall Street Journal)",
+            "link": "https://www.techmeme.com/261207/p52#a261207p52",
+            "published": "Mon, 07 Dec 2026 13:10:00 -0500"
         }
     ],
     "source_1": [
         {
-            "title": "Nvidia\u2019s Future Is One of Unrelenting Scrutiny",
-            "link": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
-            "published": "Sat, 05 Dec 2026 00:58:32 +0000"
+            "title": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
+            "link": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+            "published": "Mon, 07 Dec 2026 18:07:03 +0000"
         },
         {
-            "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
-            "link": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
-            "published": "Fri, 04 Dec 2026 17:15:03 +0000"
+            "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+            "link": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+            "published": "Mon, 07 Dec 2026 15:18:30 +0000"
         },
         {
-            "title": "Trump Visits TSMC Chip-Making Plant in Phoenix",
-            "link": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
-            "published": "Fri, 04 Dec 2026 21:06:07 +0000"
+            "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+            "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+            "published": "Mon, 07 Dec 2026 21:27:07 +0000"
         },
         {
-            "title": "Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?",
-            "link": "https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html",
-            "published": "Fri, 04 Dec 2026 10:02:01 +0000"
+            "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+            "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+            "published": "Sat, 05 Dec 2026 05:01:09 +0000"
         },
         {
-            "title": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
-            "link": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html",
-            "published": "Sun, 06 Dec 2026 16:24:50 +0000"
+            "title": "How One Man Uses Claude as His Secret Dating Coach",
+            "link": "https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html",
+            "published": "Mon, 07 Dec 2026 21:32:50 +0000"
         }
     ],
     "source_2": [
+        {
+            "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+            "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 07 Dec 2026 21:16:30 GMT"
+        },
+        {
+            "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+            "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 07 Dec 2026 10:47:52 GMT"
+        },
         {
             "title": "India wants to be a chip powerhouse. What's standing in its way?",
             "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
@@ -68,16 +78,6 @@
             "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
             "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
             "published": "Sat, 05 Dec 2026 20:56:26 GMT"
-        },
-        {
-            "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-            "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-            "published": "Sat, 05 Dec 2026 10:59:40 GMT"
-        },
-        {
-            "title": "Anthropic investor warns of 'human extinction' threat from AI",
-            "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-            "published": "Sat, 05 Dec 2026 09:14:54 GMT"
         }
     ]
 }
