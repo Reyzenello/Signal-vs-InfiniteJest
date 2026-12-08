@@ -1,83 +1,83 @@
 {
     "techmeme": [
         {
-            "title": "A comparison of Jensen Huang's and Tim Teter's congressional testimonies, which had contradictory details about Megaspeed, export compliance roles, and more (Bloomberg)",
-            "link": "https://www.techmeme.com/261208/p9#a261208p9",
-            "published": "Tue, 08 Dec 2026 02:30:01 -0500"
+            "title": "Memo: ByteDance CEO Rubo Liang takes direct control of AI unit Seed, as the company tries to catch up to DeepSeek after ByteDance's founder forbade distillation (Claudia Chong/The Information)",
+            "link": "https://www.techmeme.com/261208/p45#a261208p45",
+            "published": "Tue, 08 Dec 2026 14:55:15 -0500"
         },
         {
-            "title": "Leading US data center developers are increasingly turning to \"behind-the-meter\" power supplies, requiring complex negotiations that create lucrative legal work (Martha Muir/Financial Times)",
-            "link": "https://www.techmeme.com/261208/p8#a261208p8",
-            "published": "Tue, 08 Dec 2026 02:15:01 -0500"
+            "title": "Mottu, which runs a fleet of about 250K rental motorcycles for delivery drivers in Brazil and Mexico, raised $125M led by Uber at a $1.2B post-money valuation (Jagmeet Singh/TechCrunch)",
+            "link": "https://www.techmeme.com/261208/p44#a261208p44",
+            "published": "Tue, 08 Dec 2026 14:40:01 -0500"
         },
         {
-            "title": "Amazon confirms it is testing stair-climbing, four-wheeled delivery robots from Rivr, a Zurich-based autonomous robotics startup it acquired in March (Todd Bishop/GeekWire)",
-            "link": "https://www.techmeme.com/261208/p7#a261208p7",
-            "published": "Tue, 08 Dec 2026 02:05:43 -0500"
+            "title": "YouTube CEO Neal Mohan urges lawmakers to extend a proposed federal film and TV tax credit to creator-led studios, make \"creator\" an official job category, more (Neal Mohan/Variety)",
+            "link": "https://www.techmeme.com/261208/p43#a261208p43",
+            "published": "Tue, 08 Dec 2026 14:20:01 -0500"
         },
         {
-            "title": "The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging unauthorized use of its news articles to develop and deploy generative AI powering Grok (Karen Weise/New York Times)",
-            "link": "https://www.techmeme.com/261208/p6#a261208p6",
-            "published": "Tue, 08 Dec 2026 01:55:01 -0500"
+            "title": "The Department of Labor finalizes a rule allowing crypto to be added among other new alternative investments to existing employer-provided 401(k) options (Jesse Hamilton/CoinDesk)",
+            "link": "https://www.techmeme.com/261208/p42#a261208p42",
+            "published": "Tue, 08 Dec 2026 14:15:00 -0500"
         },
         {
-            "title": "Sources: Chinese smugglers have turned to the UK, France, Germany, and Denmark to purchase Nvidia AI chips after a US crackdown on illegal trading via SE Asia (Financial Times)",
-            "link": "https://www.techmeme.com/261208/p5#a261208p5",
-            "published": "Tue, 08 Dec 2026 01:15:02 -0500"
+            "title": "State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% (OpenRouter)",
+            "link": "https://www.techmeme.com/261208/p41#a261208p41",
+            "published": "Tue, 08 Dec 2026 14:10:01 -0500"
         }
     ],
     "source_1": [
         {
-            "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
-            "link": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
-            "published": "Tue, 08 Dec 2026 00:29:11 +0000"
+            "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China\u2019s Spy Agency",
+            "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+            "published": "Tue, 08 Dec 2026 20:01:34 +0000"
         },
         {
-            "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
-            "link": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
-            "published": "Mon, 07 Dec 2026 15:18:30 +0000"
-        },
-        {
-            "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
-            "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
-            "published": "Mon, 07 Dec 2026 23:32:55 +0000"
-        },
-        {
-            "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
-            "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-            "published": "Sat, 05 Dec 2026 05:01:09 +0000"
+            "title": "Nvidia\u2019s Top Lawyer Says He Wonders if Affair Colored Jensen Huang\u2019s Decisions",
+            "link": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+            "published": "Tue, 08 Dec 2026 01:53:29 +0000"
         },
         {
             "title": "The New York Times Sues SpaceX\u2019s A.I. Unit for Copyright Infringement",
             "link": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
             "published": "Tue, 08 Dec 2026 06:32:20 +0000"
+        },
+        {
+            "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+            "link": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+            "published": "Tue, 08 Dec 2026 01:06:58 +0000"
+        },
+        {
+            "title": "Could A.I. Help Struggling American Farmers?",
+            "link": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
+            "published": "Tue, 08 Dec 2026 17:00:15 +0000"
         }
     ],
     "source_2": [
         {
-            "title": "Retail giant Woolworths websites down after new suspected cyberattack",
-            "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-            "published": "Tue, 08 Dec 2026 06:52:29 GMT"
+            "title": "World on borrowed time with AI safety, Microsoft warns",
+            "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 17:47:05 GMT"
         },
         {
-            "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+            "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+            "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 17:14:28 GMT"
+        },
+        {
+            "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+            "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 11:35:44 GMT"
+        },
+        {
+            "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
             "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-            "published": "Tue, 08 Dec 2026 01:09:29 GMT"
+            "published": "Tue, 08 Dec 2026 10:17:17 GMT"
         },
         {
             "title": "Seven key questions about the UK's social media ban for under-16s",
             "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
-            "published": "Mon, 07 Dec 2026 22:30:14 GMT"
-        },
-        {
-            "title": "Social media to be banned for under-16s from May",
-            "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-            "published": "Mon, 07 Dec 2026 22:30:03 GMT"
-        },
-        {
-            "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-            "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-            "published": "Mon, 07 Dec 2026 21:16:30 GMT"
+            "published": "Tue, 08 Dec 2026 09:59:39 GMT"
         }
     ]
 }
