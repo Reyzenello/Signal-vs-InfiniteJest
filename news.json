@@ -1,32 +1,37 @@
 {
     "techmeme": [
         {
-            "title": "Tencent will invest \u20ac448M in Ubisoft, mostly in Vantage Studios at a \u20ac3.8B pre-money valuation, as Ubisoft must repay \u20ac675M to its creditors in November 2027 (Benoit Berthelot/Bloomberg)",
-            "link": "https://www.techmeme.com/261209/p43#a261209p43",
-            "published": "Wed, 09 Dec 2026 14:25:03 -0500"
+            "title": "Anthropic finds that Claude models can learn some misaligned behaviors from their pretraining data and that standard post-training doesn't reliably remove them (Anthropic)",
+            "link": "https://www.techmeme.com/261210/p8#a261210p8",
+            "published": "Thu, 10 Dec 2026 02:30:02 -0500"
         },
         {
-            "title": "The UK CMA opens a probe into whether Meta abused its dominance by blocking rival AI agents from WhatsApp, and proposes an interim order restoring their access (Upmanyu Trivedi/Bloomberg)",
-            "link": "https://www.techmeme.com/261209/p42#a261209p42",
-            "published": "Wed, 09 Dec 2026 14:15:06 -0500"
+            "title": "Nvidia's stock rally after Jensen Huang's reinstatement was driven by Trump's backing rather than Huang's return, as gains faded during congressional hearings (Robert Armstrong/Financial Times)",
+            "link": "https://www.techmeme.com/261210/p7#a261210p7",
+            "published": "Thu, 10 Dec 2026 02:05:02 -0500"
         },
         {
-            "title": "Sources: Anduril has been selected to build autonomous \"wingman\" drones for the British Army's Apache helicopters, beating European rivals like BAE Systems (Sylvia Pfeifer/Financial Times)",
-            "link": "https://www.techmeme.com/261209/p41#a261209p41",
-            "published": "Wed, 09 Dec 2026 14:00:53 -0500"
+            "title": "Bengaluru-based Oolka, which develops a personal finance AI agent, raised a $45M Series B led by Bessemer, with Prosus, Accel, Lightspeed, and Z47 participating (Harsh Upadhyay/Entrackr)",
+            "link": "https://www.techmeme.com/261210/p6#a261210p6",
+            "published": "Thu, 10 Dec 2026 01:50:01 -0500"
         },
         {
-            "title": "Hercules, which lets businesses use AI to create applications for CRM, ERP, and supply chain management systems, raised a $41M Series A led by General Catalyst (Jagmeet Singh/TechCrunch)",
-            "link": "https://www.techmeme.com/261209/p40#a261209p40",
-            "published": "Wed, 09 Dec 2026 12:50:01 -0500"
+            "title": "EU Employment Commissioner Roxana M\u00eenzatu says companies should not delegate HR processes to AI without human oversight as the EC prepares workplace AI rules (Barbara Moens/Financial Times)",
+            "link": "https://www.techmeme.com/261210/p5#a261210p5",
+            "published": "Thu, 10 Dec 2026 01:10:13 -0500"
         },
         {
-            "title": "Polymarket sues Utah, arguing that banning prediction markets violates the First Amendment because it is a marketplace of ideas and operates as a \"publisher\" (Kate Knibbs/Wired)",
-            "link": "https://www.techmeme.com/261209/p39#a261209p39",
-            "published": "Wed, 09 Dec 2026 12:40:01 -0500"
+            "title": "NYC Mayor Zohran Mamdani and the City Council reach a deal on the Delivery Protection Act, a bill to regulate Amazon's hiring of delivery workers in the city (New York Times)",
+            "link": "https://www.techmeme.com/261210/p4#a261210p4",
+            "published": "Thu, 10 Dec 2026 00:55:24 -0500"
         }
     ],
     "source_1": [
+        {
+            "title": "Nvidia Outlines New Risks to Its Business in Filing",
+            "link": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+            "published": "Thu, 10 Dec 2026 08:25:51 +0000"
+        },
         {
             "title": "How Anthropic\u2019s AI Discovery Ignited a Race to Protect the Internet",
             "link": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
@@ -38,22 +43,32 @@
             "published": "Wed, 09 Dec 2026 15:37:34 +0000"
         },
         {
-            "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China\u2019s Spy Agency",
-            "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
-            "published": "Tue, 08 Dec 2026 20:01:35 +0000"
+            "title": "Are A.I. Cameras the Future of Farming?",
+            "link": "https://www.nytimes.com/video/technology/100000011230977/ai-cameras-farming.html",
+            "published": "Tue, 08 Dec 2026 17:00:44 +0000"
         },
         {
-            "title": "Nvidia\u2019s Top Lawyer Says He Wonders if Affair Colored Jensen Huang\u2019s Decisions",
-            "link": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
-            "published": "Tue, 08 Dec 2026 01:53:29 +0000"
-        },
-        {
-            "title": "This Was the Year A.I. in Documentaries Became (Worryingly) Widespread",
-            "link": "https://www.nytimes.com/2026/12/09/movies/14th-musk-documentaries-ai.html",
-            "published": "Wed, 09 Dec 2026 10:02:30 +0000"
+            "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+            "link": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+            "published": "Thu, 10 Dec 2026 02:38:18 +0000"
         }
     ],
     "source_2": [
+        {
+            "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+            "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 08:18:07 GMT"
+        },
+        {
+            "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+            "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 03:59:52 GMT"
+        },
+        {
+            "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+            "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 03:04:24 GMT"
+        },
         {
             "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
             "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
@@ -63,21 +78,6 @@
             "title": "Businesses told to patch systems over vulnerability in Microsoft software",
             "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
             "published": "Wed, 09 Dec 2026 19:05:08 GMT"
-        },
-        {
-            "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-            "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-            "published": "Wed, 09 Dec 2026 17:45:48 GMT"
-        },
-        {
-            "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-            "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-            "published": "Wed, 09 Dec 2026 13:09:45 GMT"
-        },
-        {
-            "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-            "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-            "published": "Wed, 09 Dec 2026 13:08:04 GMT"
         }
     ]
 }
