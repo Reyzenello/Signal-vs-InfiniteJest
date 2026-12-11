@@ -1,83 +1,83 @@
 {
     "techmeme": [
         {
-            "title": "Anthropic finds that Claude models can learn some misaligned behaviors from their pretraining data and that standard post-training doesn't reliably remove them (Anthropic)",
-            "link": "https://www.techmeme.com/261210/p8#a261210p8",
-            "published": "Thu, 10 Dec 2026 02:30:02 -0500"
+            "title": "Rowan says it is pausing work on its Texas data center, part of a $4.2B buildout leased to a major US tech firm, while a state-ordered audit delays grid hookup (Naureen S Malik/Bloomberg)",
+            "link": "https://www.techmeme.com/261210/p55#a261210p55",
+            "published": "Thu, 10 Dec 2026 21:45:01 -0500"
         },
         {
-            "title": "Nvidia's stock rally after Jensen Huang's reinstatement was driven by Trump's backing rather than Huang's return, as gains faded during congressional hearings (Robert Armstrong/Financial Times)",
-            "link": "https://www.techmeme.com/261210/p7#a261210p7",
-            "published": "Thu, 10 Dec 2026 02:05:02 -0500"
+            "title": "Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was \"alarmed about the reckless pace of AI development\" at the company (Rebecca Bellan/TechCrunch)",
+            "link": "https://www.techmeme.com/261210/p54#a261210p54",
+            "published": "Thu, 10 Dec 2026 20:45:01 -0500"
         },
         {
-            "title": "Bengaluru-based Oolka, which develops a personal finance AI agent, raised a $45M Series B led by Bessemer, with Prosus, Accel, Lightspeed, and Z47 participating (Harsh Upadhyay/Entrackr)",
-            "link": "https://www.techmeme.com/261210/p6#a261210p6",
-            "published": "Thu, 10 Dec 2026 01:50:01 -0500"
+            "title": "Sources: Plaid has hired bankers for an IPO that could come in Q1 2027 and could seek a valuation of around $15B or more, up from $8B earlier this year (Wall Street Journal)",
+            "link": "https://www.techmeme.com/261210/p53#a261210p53",
+            "published": "Thu, 10 Dec 2026 20:00:49 -0500"
         },
         {
-            "title": "EU Employment Commissioner Roxana M\u00eenzatu says companies should not delegate HR processes to AI without human oversight as the EC prepares workplace AI rules (Barbara Moens/Financial Times)",
-            "link": "https://www.techmeme.com/261210/p5#a261210p5",
-            "published": "Thu, 10 Dec 2026 01:10:13 -0500"
+            "title": "OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Uber in early December (Mark Stenberg/Adweek)",
+            "link": "https://www.techmeme.com/261210/p52#a261210p52",
+            "published": "Thu, 10 Dec 2026 18:45:00 -0500"
         },
         {
-            "title": "NYC Mayor Zohran Mamdani and the City Council reach a deal on the Delivery Protection Act, a bill to regulate Amazon's hiring of delivery workers in the city (New York Times)",
-            "link": "https://www.techmeme.com/261210/p4#a261210p4",
-            "published": "Thu, 10 Dec 2026 00:55:24 -0500"
+            "title": "At a hearing, Trump's cyber director nominee Kirsten Davies endorsed a reporting requirement for rogue AI incidents, refused to call January 6 an attack, more (Eric Geller/Cybersecurity Dive)",
+            "link": "https://www.techmeme.com/261210/p51#a261210p51",
+            "published": "Thu, 10 Dec 2026 17:40:02 -0500"
         }
     ],
     "source_1": [
         {
-            "title": "Nvidia Outlines New Risks to Its Business in Filing",
+            "title": "Nvidia\u2019s Stock Erases Gains Since Jensen Huang\u2019s Return",
+            "link": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+            "published": "Thu, 10 Dec 2026 22:39:27 +0000"
+        },
+        {
+            "title": "Jensen Huang Pledges to Remake Nvidia\u2019s Chip Business to Prevent Smuggling",
+            "link": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+            "published": "Thu, 10 Dec 2026 23:03:46 +0000"
+        },
+        {
+            "title": "Nvidia Saga Is a \u2018Game Changer\u2019 for Europe\u2019s Ties to the U.S. and China",
+            "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+            "published": "Thu, 10 Dec 2026 16:44:48 +0000"
+        },
+        {
+            "title": "This Was the Year A.I. in Documentaries Became (Worryingly) Widespread",
+            "link": "https://www.nytimes.com/2026/12/09/movies/14th-musk-documentaries-ai.html",
+            "published": "Thu, 10 Dec 2026 05:56:46 +0000"
+        },
+        {
+            "title": "Nvidia Cuts Jensen Huang\u2019s Salary to $1 and Flags New Risks in Filings",
             "link": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
-            "published": "Thu, 10 Dec 2026 08:25:51 +0000"
-        },
-        {
-            "title": "How Anthropic\u2019s AI Discovery Ignited a Race to Protect the Internet",
-            "link": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
-            "published": "Wed, 09 Dec 2026 20:08:15 +0000"
-        },
-        {
-            "title": "Could A.I. Help Struggling American Farmers?",
-            "link": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
-            "published": "Wed, 09 Dec 2026 15:37:34 +0000"
-        },
-        {
-            "title": "Are A.I. Cameras the Future of Farming?",
-            "link": "https://www.nytimes.com/video/technology/100000011230977/ai-cameras-farming.html",
-            "published": "Tue, 08 Dec 2026 17:00:44 +0000"
-        },
-        {
-            "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
-            "link": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-            "published": "Thu, 10 Dec 2026 02:38:18 +0000"
+            "published": "Fri, 11 Dec 2026 01:27:12 +0000"
         }
     ],
     "source_2": [
         {
-            "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-            "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 10 Dec 2026 08:18:07 GMT"
+            "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+            "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 03:02:59 GMT"
         },
         {
-            "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-            "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 10 Dec 2026 03:59:52 GMT"
+            "title": "Why packaging is becoming collectable",
+            "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 00:02:31 GMT"
         },
         {
-            "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-            "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 10 Dec 2026 03:04:24 GMT"
+            "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+            "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 19:28:58 GMT"
         },
         {
-            "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-            "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-            "published": "Wed, 09 Dec 2026 19:19:54 GMT"
+            "title": "ChatGPT spots man is having stroke in chat about tech support",
+            "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 16:09:02 GMT"
         },
         {
-            "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-            "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-            "published": "Wed, 09 Dec 2026 19:05:08 GMT"
+            "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+            "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 13:26:22 GMT"
         }
     ]
 }
