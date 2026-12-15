@@ -1,36 +1,46 @@
 {
     "techmeme": [
         {
-            "title": "SMIC co-founder Xie Zhifeng says China's chipmakers, once a year behind TSMC, are now five or six years behind, and the gap is widening amid US restrictions (Shane Downing/Tom's Hardware)",
-            "link": "https://www.techmeme.com/261214/p8#a261214p8",
-            "published": "Mon, 14 Dec 2026 01:40:00 -0500"
+            "title": "Researchers: hackers used a Microsoft .NET flaw to target 80+ federal, state, and municipal government agencies in recent days, including NASA, DOE, and USPTO (Maggie Miller/Politico)",
+            "link": "https://www.techmeme.com/261214/p56#a261214p56",
+            "published": "Mon, 14 Dec 2026 21:45:01 -0500"
         },
         {
-            "title": "China's rare earth export restrictions have sent prices soaring abroad, with some elements costing 100x more than in China, threatening supplies for the AI boom (Keith Bradsher/New York Times)",
-            "link": "https://www.techmeme.com/261214/p7#a261214p7",
-            "published": "Mon, 14 Dec 2026 01:40:00 -0500"
+            "title": "A bipartisan coalition of 24 states, led by Ohio and New York, sues the CFTC, claiming its new prediction market rules unlawfully permit sports betting (Marshall Cohen/CNN)",
+            "link": "https://www.techmeme.com/261214/p55#a261214p55",
+            "published": "Mon, 14 Dec 2026 20:15:00 -0500"
         },
         {
-            "title": "India's Black Box strikes a $500M+ deal with an unnamed company for a US data center project, including converting ~$200M in booked orders into a contract (Sanjai P R/Bloomberg)",
-            "link": "https://www.techmeme.com/261214/p6#a261214p6",
-            "published": "Mon, 14 Dec 2026 01:30:03 -0500"
+            "title": "Sources: as Trump pushed for Huang's return, DNI Clayton connected Nvidia's counsel to Vance's national security adviser, who said Huang was not a natsec threat (New York Times)",
+            "link": "https://www.techmeme.com/261214/p54#a261214p54",
+            "published": "Mon, 14 Dec 2026 19:30:05 -0500"
         },
         {
-            "title": "China lifts sanctions on Germany-based ASML supplier Sindlhauser, whose addition to China's export control list in July restricted its access to rare earths (Bloomberg)",
-            "link": "https://www.techmeme.com/261214/p5#a261214p5",
-            "published": "Mon, 14 Dec 2026 01:20:02 -0500"
+            "title": "Sources: in a first, Anthropic agreed to subsidize financing for a data center, covering interest costs above an 8.6% yield on a $5.25B TeraWulf junk bond (Bloomberg)",
+            "link": "https://www.techmeme.com/261214/p53#a261214p53",
+            "published": "Mon, 14 Dec 2026 18:50:14 -0500"
         },
         {
-            "title": "Zurich-based LatentWorlds, whose platform helps physical AI companies collect, annotate, store, and query training data, raised a $31M seed led by Northzone (John Koetsier/Forbes)",
-            "link": "https://www.techmeme.com/261214/p4#a261214p4",
-            "published": "Mon, 14 Dec 2026 01:01:08 -0500"
+            "title": "Florida AG Uthmeier launches an investigation into Muse over allegations that it accesses info, like private messages, users had not intended to share with Meta (Wendy Davis/MediaPost)",
+            "link": "https://www.techmeme.com/261214/p51#a261214p51",
+            "published": "Mon, 14 Dec 2026 18:01:12 -0500"
         }
     ],
     "source_1": [
         {
-            "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
-            "link": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
-            "published": "Sat, 12 Dec 2026 23:53:22 +0000"
+            "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+            "link": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+            "published": "Tue, 15 Dec 2026 02:29:27 +0000"
+        },
+        {
+            "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+            "link": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+            "published": "Mon, 14 Dec 2026 10:01:39 +0000"
+        },
+        {
+            "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+            "link": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+            "published": "Mon, 14 Dec 2026 16:04:10 +0000"
         },
         {
             "title": "Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.",
@@ -38,22 +48,27 @@
             "published": "Fri, 11 Dec 2026 10:00:46 +0000"
         },
         {
-            "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
-            "link": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
-            "published": "Sat, 12 Dec 2026 10:00:10 +0000"
-        },
-        {
-            "title": "The Chips at the Center of Everything",
-            "link": "https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html",
-            "published": "Fri, 11 Dec 2026 12:56:05 +0000"
-        },
-        {
-            "title": "U.N. Outlines A.I.\u2019s Potential for Child Harm in New Report",
-            "link": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
-            "published": "Mon, 14 Dec 2026 00:00:05 +0000"
+            "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
+            "link": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
+            "published": "Mon, 14 Dec 2026 15:49:50 +0000"
         }
     ],
     "source_2": [
+        {
+            "title": "Will the Nvidia scandal help rival chip makers?",
+            "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 00:03:13 GMT"
+        },
+        {
+            "title": "UK must build more data centres to support AI, says ex-PM Blair",
+            "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 14 Dec 2026 15:57:56 GMT"
+        },
+        {
+            "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+            "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 14 Dec 2026 12:53:07 GMT"
+        },
         {
             "title": "Anthropic boss says 'we don't know how' AI models work",
             "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
@@ -63,21 +78,6 @@
             "title": "Should India's bank customers be worried about their money?",
             "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
             "published": "Sun, 13 Dec 2026 23:34:11 GMT"
-        },
-        {
-            "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-            "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-            "published": "Sat, 12 Dec 2026 11:14:55 GMT"
-        },
-        {
-            "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-            "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-            "published": "Fri, 11 Dec 2026 21:49:15 GMT"
-        },
-        {
-            "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-            "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-            "published": "Fri, 11 Dec 2026 20:56:01 GMT"
         }
     ]
 }
