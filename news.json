@@ -1,29 +1,29 @@
 {
     "techmeme": [
         {
-            "title": "Sources: Jensen Huang admitted at a classified House hearing last week to having sex with more foreign nationals than he'd acknowledged, including one in Taiwan (New York Times)",
-            "link": "https://www.techmeme.com/261215/p49#a261215p49",
-            "published": "Tue, 15 Dec 2026 19:45:01 -0500"
+            "title": "Blacklight Science used AI to analyze 1M+ scientific papers, finding 500 with possible errors or fraud; Nobel laureate David Baker is investigating his work (New York Times)",
+            "link": "https://www.techmeme.com/261216/p22#a261216p22",
+            "published": "Wed, 16 Dec 2026 07:15:01 -0500"
         },
         {
-            "title": "Doppel, which makes an AI social engineering detection service, raised a $150M Series D led by 9Yards at a $1.25B valuation, up from $600M+ in November 2025 (Duncan Riley/SiliconANGLE)",
-            "link": "https://www.techmeme.com/261215/p48#a261215p48",
-            "published": "Tue, 15 Dec 2026 19:25:01 -0500"
+            "title": "Howard Lutnick faces intense scrutiny over failures to stop Nvidia chip smuggling to China; a 2025 demand for a 15% Samsung stake caused a diplomatic incident (Financial Times)",
+            "link": "https://www.techmeme.com/261216/p21#a261216p21",
+            "published": "Wed, 16 Dec 2026 06:55:01 -0500"
         },
         {
-            "title": "The Wikimedia Foundation says its annual hardware costs have hit $13M, up from $4M-$5M in previous years, driven by component and RAM shortages and AI traffic (Stevie Bonifield/The Verge)",
-            "link": "https://www.techmeme.com/261215/p47#a261215p47",
-            "published": "Tue, 15 Dec 2026 18:55:02 -0500"
+            "title": "Sources: Trump officials leak damaging dossiers and information about Howard Lutnick to Senate offices ahead of his Senate Banking Committee hearing on Thursday (Wall Street Journal)",
+            "link": "https://www.techmeme.com/261216/p20#a261216p20",
+            "published": "Wed, 16 Dec 2026 06:45:01 -0500"
         },
         {
-            "title": "The draft US SAFE AI Act would make developers liable for foreseeable harm from frontier models and let CAISI block open-weight releases over safety issues (Bruno Ferreira/Tom's Hardware)",
-            "link": "https://www.techmeme.com/261215/p46#a261215p46",
-            "published": "Tue, 15 Dec 2026 18:45:01 -0500"
+            "title": "GPT-6.3 Astra guessed a phone password from a video with the screen obscured within 10 tries on 4/5 tests; Gemini 4 Neon hit 1/5 and Opus 5.5 refused the task (@intelligence_ai)",
+            "link": "https://www.techmeme.com/261216/p19#a261216p19",
+            "published": "Wed, 16 Dec 2026 06:30:00 -0500"
         },
         {
-            "title": "SemiAnalysis: OpenAI's Jalape\u00f1o chip beats Nvidia's Vera Rubin NVL72 on performance per watt running Meta's Muse Spark Open in an agentic inference benchmark (@semianalysis_)",
-            "link": "https://www.techmeme.com/261215/p45#a261215p45",
-            "published": "Tue, 15 Dec 2026 18:05:10 -0500"
+            "title": "Enterprise AI output is rapidly shifting toward agentic AI tools, which accounted for 76% of enterprise output tokens in November, up from 38% in May 2026 (OpenAI)",
+            "link": "https://www.techmeme.com/261216/p18#a261216p18",
+            "published": "Wed, 16 Dec 2026 06:20:05 -0500"
         }
     ],
     "source_1": [
@@ -48,12 +48,27 @@
             "published": "Fri, 11 Dec 2026 10:00:46 +0000"
         },
         {
-            "title": "Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM",
-            "link": "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html",
-            "published": "Tue, 15 Dec 2026 17:23:10 +0000"
+            "title": "States Sue A.I. Companies Over \u2018Ultrahazardous Activity\u2019",
+            "link": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+            "published": "Wed, 16 Dec 2026 11:54:38 +0000"
         }
     ],
     "source_2": [
+        {
+            "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+            "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 07:42:40 GMT"
+        },
+        {
+            "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+            "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 06:21:05 GMT"
+        },
+        {
+            "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+            "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 05:55:59 GMT"
+        },
         {
             "title": "Watch: Trying out South Korea's free official AI chatbot",
             "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
@@ -63,21 +78,6 @@
             "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
             "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
             "published": "Tue, 15 Dec 2026 18:02:43 GMT"
-        },
-        {
-            "title": "Tesla's self-driving system approved for whole of EU",
-            "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-            "published": "Tue, 15 Dec 2026 14:06:38 GMT"
-        },
-        {
-            "title": "Dangerous AI incident could be weeks away, warns PM",
-            "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-            "published": "Tue, 15 Dec 2026 13:21:46 GMT"
-        },
-        {
-            "title": "Karan Johar on ending 'Koffee', single parenting and AI",
-            "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
-            "published": "Tue, 15 Dec 2026 10:00:20 GMT"
         }
     ]
 }
