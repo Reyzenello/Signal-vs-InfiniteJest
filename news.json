@@ -1,36 +1,36 @@
 {
     "techmeme": [
         {
-            "title": "A State Department memo in June warned of \"industrial-scale\" AI chip diversion to China worth $1.2B+; source: Commerce \"took no action\" on 12 flagged companies (Josh Boswell/CBS News)",
-            "link": "https://www.techmeme.com/261216/p71#a261216p71",
-            "published": "Wed, 16 Dec 2026 20:55:14 -0500"
+            "title": "Teamworks, a sports industry operations software maker, raised $390M at a $2.1B valuation and closed its acquisition of Synergy Sports from Sportradar (Randall Williams/Bloomberg)",
+            "link": "https://www.techmeme.com/261217/p15#a261217p15",
+            "published": "Thu, 17 Dec 2026 04:15:01 -0500"
         },
         {
-            "title": "Trump says Amazon and Microsoft will be allowed to sign the White House's voluntary AI safety accord, signed by Nvidia, OpenAI, Meta, and others in September (Reuters)",
-            "link": "https://www.techmeme.com/261216/p70#a261216p70",
-            "published": "Wed, 16 Dec 2026 20:15:02 -0500"
+            "title": "Microsoft says an internal security scan triggered a dormant bug that caused Sunday's Azure outage, disrupting flights, school software, and business apps (Todd Bishop/GeekWire)",
+            "link": "https://www.techmeme.com/261217/p14#a261217p14",
+            "published": "Thu, 17 Dec 2026 03:50:02 -0500"
         },
         {
-            "title": "A US judge approves Character.AI's $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters)",
-            "link": "https://www.techmeme.com/261216/p69#a261216p69",
-            "published": "Wed, 16 Dec 2026 19:15:00 -0500"
+            "title": "A historian details using Claude Fable to find a previously unknown 1593 lawsuit against Shakespeare, by testing hundreds of spellings in garbled OCR records (Benjamin Breen/Res Obscura)",
+            "link": "https://www.techmeme.com/261217/p13#a261217p13",
+            "published": "Thu, 17 Dec 2026 02:40:36 -0500"
         },
         {
-            "title": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)",
-            "link": "https://www.techmeme.com/261216/p68#a261216p68",
-            "published": "Wed, 16 Dec 2026 18:05:01 -0500"
+            "title": "Interviews with representatives of 21 hacking groups reveal that 14 groups used AI for hacking, as AI makes cyberattacks more efficient by automating tasks (New York Times)",
+            "link": "https://www.techmeme.com/261217/p12#a261217p12",
+            "published": "Thu, 17 Dec 2026 02:30:00 -0500"
         },
         {
-            "title": "Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API (Meta Newsroom)",
-            "link": "https://www.techmeme.com/261216/p67#a261216p67",
-            "published": "Wed, 16 Dec 2026 17:50:02 -0500"
+            "title": "Neocloud and data center companies backed by Nvidia, including Nscale and Firmus, face setbacks, testing the AI chipmaker's support for the broader industry (Financial Times)",
+            "link": "https://www.techmeme.com/261217/p11#a261217p11",
+            "published": "Thu, 17 Dec 2026 02:25:36 -0500"
         }
     ],
     "source_1": [
         {
             "title": "Cut Off From Nvidia, China\u2019s A.I. Companies Fear Becoming \u2018Cannon Fodder\u2019",
             "link": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
-            "published": "Wed, 16 Dec 2026 16:54:35 +0000"
+            "published": "Thu, 17 Dec 2026 02:54:58 +0000"
         },
         {
             "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
@@ -55,9 +55,14 @@
     ],
     "source_2": [
         {
+            "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+            "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 03:28:01 GMT"
+        },
+        {
             "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
             "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 17 Dec 2026 01:55:34 GMT"
+            "published": "Thu, 17 Dec 2026 02:23:09 GMT"
         },
         {
             "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
@@ -73,11 +78,6 @@
             "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
             "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
             "published": "Wed, 16 Dec 2026 21:15:58 GMT"
-        },
-        {
-            "title": "Meta launches changes for teens in US following $18bn settlement",
-            "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
-            "published": "Wed, 16 Dec 2026 13:31:55 GMT"
         }
     ]
 }
