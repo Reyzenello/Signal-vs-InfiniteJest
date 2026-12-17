@@ -1,29 +1,29 @@
 {
     "techmeme": [
         {
-            "title": "Teamworks, a sports industry operations software maker, raised $390M at a $2.1B valuation and closed its acquisition of Synergy Sports from Sportradar (Randall Williams/Bloomberg)",
-            "link": "https://www.techmeme.com/261217/p15#a261217p15",
-            "published": "Thu, 17 Dec 2026 04:15:01 -0500"
+            "title": "Howard Lutnick deflects responsibility for the flow of Nvidia chips to China, instead blaming Scott Bessent, US trade rep Jamieson Greer, and agencies like DOD (Alan Rappeport/New York Times)",
+            "link": "https://www.techmeme.com/261217/p42#a261217p42",
+            "published": "Thu, 17 Dec 2026 11:20:02 -0500"
         },
         {
-            "title": "Microsoft says an internal security scan triggered a dormant bug that caused Sunday's Azure outage, disrupting flights, school software, and business apps (Todd Bishop/GeekWire)",
-            "link": "https://www.techmeme.com/261217/p14#a261217p14",
-            "published": "Thu, 17 Dec 2026 03:50:02 -0500"
+            "title": "Spotify now lets users upload their own audio to stream across devices and share with up to 10 people; uploads are capped at 10 hours on Free and 100 on Premium (Stevie Bonifield/The Verge)",
+            "link": "https://www.techmeme.com/261217/p41#a261217p41",
+            "published": "Thu, 17 Dec 2026 11:15:04 -0500"
         },
         {
-            "title": "A historian details using Claude Fable to find a previously unknown 1593 lawsuit against Shakespeare, by testing hundreds of spellings in garbled OCR records (Benjamin Breen/Res Obscura)",
-            "link": "https://www.techmeme.com/261217/p13#a261217p13",
-            "published": "Thu, 17 Dec 2026 02:40:36 -0500"
+            "title": "Lutnick says Nvidia's internal no-sale list, which included Megaspeed, was \"identical in effect\" to Commerce's Entity List; senators in both parties disagree (Axios)",
+            "link": "https://www.techmeme.com/261217/p40#a261217p40",
+            "published": "Thu, 17 Dec 2026 11:05:02 -0500"
         },
         {
-            "title": "Interviews with representatives of 21 hacking groups reveal that 14 groups used AI for hacking, as AI makes cyberattacks more efficient by automating tasks (New York Times)",
-            "link": "https://www.techmeme.com/261217/p12#a261217p12",
-            "published": "Thu, 17 Dec 2026 02:30:00 -0500"
+            "title": "Vertical, which is developing an \"AI teammate\" for engineers in aerospace, defense, energy, and robotics, raised a $15M seed led by Founders Fund and Creandum (Ingrid Lunden/Resilience Media)",
+            "link": "https://www.techmeme.com/261217/p39#a261217p39",
+            "published": "Thu, 17 Dec 2026 10:56:12 -0500"
         },
         {
-            "title": "Neocloud and data center companies backed by Nvidia, including Nscale and Firmus, face setbacks, testing the AI chipmaker's support for the broader industry (Financial Times)",
-            "link": "https://www.techmeme.com/261217/p11#a261217p11",
-            "published": "Thu, 17 Dec 2026 02:25:36 -0500"
+            "title": "Micron plans to invest $25B to build its first US advanced packaging facility for high-bandwidth memory chips in New York, expected to begin production in 2031 (Anhata Rooprai/Reuters)",
+            "link": "https://www.techmeme.com/261217/p38#a261217p38",
+            "published": "Thu, 17 Dec 2026 10:41:08 -0500"
         }
     ],
     "source_1": [
@@ -48,12 +48,27 @@
             "published": "Wed, 16 Dec 2026 14:15:31 +0000"
         },
         {
-            "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
-            "link": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
-            "published": "Wed, 16 Dec 2026 22:37:16 +0000"
+            "title": "Lutnick Blames Bessent and Everyone But Himself for Nvidia Chips Sold to China",
+            "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+            "published": "Thu, 17 Dec 2026 16:07:28 +0000"
         }
     ],
     "source_2": [
+        {
+            "title": "TikTok fined \u20ac1.9bn and told to stop 'addictive features'",
+            "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 14:03:48 GMT"
+        },
+        {
+            "title": "England's esports team crowned champions of Europe",
+            "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 13:05:17 GMT"
+        },
+        {
+            "title": "A company has been hacked and my data has been stolen - what should I do?",
+            "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 10:07:16 GMT"
+        },
         {
             "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
             "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
@@ -63,21 +78,6 @@
             "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
             "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
             "published": "Thu, 17 Dec 2026 02:23:09 GMT"
-        },
-        {
-            "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-            "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 17 Dec 2026 01:19:32 GMT"
-        },
-        {
-            "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-            "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 17 Dec 2026 00:18:13 GMT"
-        },
-        {
-            "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-            "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-            "published": "Wed, 16 Dec 2026 21:15:58 GMT"
         }
     ]
 }
