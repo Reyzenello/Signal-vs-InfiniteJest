@@ -1,6 +1,16 @@
 {
     "techmeme": [
         {
+            "title": "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe (Ionut Arghire/SecurityWeek)",
+            "link": "https://www.techmeme.com/261219/p16#a261219p16",
+            "published": "Sat, 19 Dec 2026 19:20:00 -0500"
+        },
+        {
+            "title": "A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times)",
+            "link": "https://www.techmeme.com/261219/p15#a261219p15",
+            "published": "Sat, 19 Dec 2026 19:00:14 -0500"
+        },
+        {
             "title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
             "link": "https://www.techmeme.com/261219/p14#a261219p14",
             "published": "Sat, 19 Dec 2026 16:00:50 -0500"
@@ -14,16 +24,6 @@
             "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
             "link": "https://www.techmeme.com/261219/p12#a261219p12",
             "published": "Sat, 19 Dec 2026 11:20:01 -0500"
-        },
-        {
-            "title": "Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more (Lee Harris/Financial Times)",
-            "link": "https://www.techmeme.com/261219/p11#a261219p11",
-            "published": "Sat, 19 Dec 2026 10:40:02 -0500"
-        },
-        {
-            "title": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B (Chainalysis)",
-            "link": "https://www.techmeme.com/261219/p10#a261219p10",
-            "published": "Sat, 19 Dec 2026 08:35:02 -0500"
         }
     ],
     "source_1": [
@@ -55,6 +55,16 @@
     ],
     "source_2": [
         {
+            "title": "I asked an AI bot to make my phone calls. Here's what happened",
+            "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 00:40:33 GMT"
+        },
+        {
+            "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+            "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 23:05:29 GMT"
+        },
+        {
             "title": "007 will return - James Bond game sequel revealed to be in the works",
             "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
             "published": "Fri, 18 Dec 2026 18:08:57 GMT"
@@ -68,16 +78,6 @@
             "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
             "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
             "published": "Fri, 18 Dec 2026 15:20:54 GMT"
-        },
-        {
-            "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-            "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-            "published": "Fri, 18 Dec 2026 07:06:04 GMT"
-        },
-        {
-            "title": "Crypto thefts soar past $9bn to new high, researchers say",
-            "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-            "published": "Fri, 18 Dec 2026 02:13:28 GMT"
         }
     ]
 }
