@@ -1,68 +1,73 @@
 {
     "techmeme": [
         {
-            "title": "Capital One agrees to acquire Cars.com for ~$993M in cash, paying $17 per share, set to close in Q1 2027; Cars.com serves 24M+ car buyers and sellers per month (Catriona Marangi/CNBC)",
-            "link": "https://www.techmeme.com/261221/p23#a261221p23",
-            "published": "Mon, 21 Dec 2026 09:50:05 -0500"
+            "title": "Elon Musk confirms that X removed view counts from posts in its main feed and plans to remove \"all engagement metrics\" from the feed to reduce \"pixel noise\" (Kevin Dolak/The Hollywood Reporter)",
+            "link": "https://www.techmeme.com/261221/p43#a261221p43",
+            "published": "Mon, 21 Dec 2026 17:15:08 -0500"
         },
         {
-            "title": "Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging (About Amazon)",
-            "link": "https://www.techmeme.com/261221/p22#a261221p22",
-            "published": "Mon, 21 Dec 2026 09:01:00 -0500"
+            "title": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval (Justin Papp/CNBC)",
+            "link": "https://www.techmeme.com/261221/p42#a261221p42",
+            "published": "Mon, 21 Dec 2026 17:00:01 -0500"
         },
         {
-            "title": "Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures (Madison Mills/Axios)",
-            "link": "https://www.techmeme.com/261221/p21#a261221p21",
-            "published": "Mon, 21 Dec 2026 08:55:00 -0500"
+            "title": "OpenAI releases GPT-6.2 Cyber to select Daybreak customers, calling it its strongest model for finding exploits and patching bugs, even without source code (OpenAI)",
+            "link": "https://www.techmeme.com/261221/p41#a261221p41",
+            "published": "Mon, 21 Dec 2026 16:25:00 -0500"
         },
         {
-            "title": "OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada (Bloomberg)",
-            "link": "https://www.techmeme.com/261221/p20#a261221p20",
-            "published": "Mon, 21 Dec 2026 08:50:07 -0500"
+            "title": "Anthropic says it delayed Opus 5.6 to strengthen biology safeguards; it will reroute some bio, cyber, cryptography, and LLM pretraining requests to older models (Radhika Rajkumar/ZDNET)",
+            "link": "https://www.techmeme.com/261221/p40#a261221p40",
+            "published": "Mon, 21 Dec 2026 16:15:01 -0500"
         },
         {
-            "title": "Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom (Bloomberg)",
-            "link": "https://www.techmeme.com/261221/p19#a261221p19",
-            "published": "Mon, 21 Dec 2026 07:35:01 -0500"
+            "title": "Meta launches Muse Network, letting users' Muse agents work with those of family, friends, and colleagues to compare calendars, coordinate plans, and more (Meta Newsroom)",
+            "link": "https://www.techmeme.com/261221/p39#a261221p39",
+            "published": "Mon, 21 Dec 2026 16:01:36 -0500"
         }
     ],
     "source_1": [
         {
-            "title": "Nvidia\u2019s Board Tells Congress It Had to Bring Jensen Huang Back",
-            "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-            "published": "Fri, 18 Dec 2026 20:11:04 +0000"
+            "title": "Nvidia\u2019s Political Problems Complicate a Drive to Make A.I. a Commodity",
+            "link": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+            "published": "Mon, 21 Dec 2026 16:37:33 +0000"
         },
         {
-            "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-            "link": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
-            "published": "Fri, 18 Dec 2026 11:54:02 +0000"
+            "title": "Nvidia\u2019s Jensen Huang Tells Employees \u2018I Let You Down\u2019",
+            "link": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+            "published": "Mon, 21 Dec 2026 18:47:31 +0000"
         },
         {
-            "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
-            "link": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
-            "published": "Fri, 18 Dec 2026 03:32:43 +0000"
-        },
-        {
-            "title": "2026: The Most Surprising Year Ever in Tech",
-            "link": "https://www.nytimes.com/2026/12/18/podcasts/hardfork-lutnick-year-in-tech.html",
-            "published": "Fri, 18 Dec 2026 11:00:19 +0000"
+            "title": "Data Center Developers Bet Texas Democrats Won\u2019t Derail Them",
+            "link": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+            "published": "Mon, 21 Dec 2026 10:00:38 +0000"
         },
         {
             "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
             "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-            "published": "Mon, 21 Dec 2026 14:16:04 +0000"
+            "published": "Mon, 21 Dec 2026 16:06:33 +0000"
+        },
+        {
+            "title": "Nvidia\u2019s Board Tells Congress It Had to Bring Jensen Huang Back",
+            "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+            "published": "Mon, 21 Dec 2026 19:31:59 +0000"
         }
     ],
     "source_2": [
         {
+            "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+            "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 20:46:23 GMT"
+        },
+        {
+            "title": "China vows measures against US laws to restrict AI chip exports",
+            "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 15:54:41 GMT"
+        },
+        {
             "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
             "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
             "published": "Mon, 21 Dec 2026 14:53:39 GMT"
-        },
-        {
-            "title": "China threatens measures against US laws to restrict AI chip exports",
-            "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-            "published": "Mon, 21 Dec 2026 14:30:59 GMT"
         },
         {
             "title": "I asked an AI bot to make my phone calls. Here's what happened",
@@ -73,11 +78,6 @@
             "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
             "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
             "published": "Sat, 19 Dec 2026 23:05:29 GMT"
-        },
-        {
-            "title": "007 will return - James Bond game sequel revealed to be in the works",
-            "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-            "published": "Fri, 18 Dec 2026 18:08:57 GMT"
         }
     ]
 }
