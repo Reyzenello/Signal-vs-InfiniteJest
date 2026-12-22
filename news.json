@@ -1,29 +1,29 @@
 {
     "techmeme": [
         {
-            "title": "Sources: UK officials are exploring collaborations with other countries to build sovereign AI models; PM Andy Burnham called for control over critical models (Financial Times)",
-            "link": "https://www.techmeme.com/261222/p18#a261222p18",
-            "published": "Tue, 22 Dec 2026 06:20:00 -0500"
+            "title": "A judge pauses an NYC law requiring Uber, Amazon, and others to give workers notice before deactivation, finding the companies are likely to win their challenge (Spencer Soper/Bloomberg)",
+            "link": "https://www.techmeme.com/261222/p35#a261222p35",
+            "published": "Tue, 22 Dec 2026 14:00:40 -0500"
         },
         {
-            "title": "Germany-based surveillance drone maker Quantum Systems extends its $1.2B Series D in July, boosting its valuation from $8B to $11B, as it plans an IPO (Mark Bergen/Bloomberg)",
-            "link": "https://www.techmeme.com/261222/p17#a261222p17",
-            "published": "Tue, 22 Dec 2026 06:15:01 -0500"
+            "title": "Congress' AI policy feels like bringing a chainsaw to surgery, as it unanimously passes chip curbs and Democrats seek DOJ scrutiny of Nvidia's Hugging Face deal (Bloomberg)",
+            "link": "https://www.techmeme.com/261222/p34#a261222p34",
+            "published": "Tue, 22 Dec 2026 13:30:01 -0500"
         },
         {
-            "title": "Anthropic says ~50% of its AI R&D work hit Automation Level 4, where humans supervise while agents execute most tasks, in November, up from under 1% in February (Anthropic)",
-            "link": "https://www.techmeme.com/261222/p16#a261222p16",
-            "published": "Tue, 22 Dec 2026 06:10:00 -0500"
+            "title": "An interview with Jensen Huang about his return to Nvidia, the company's plans to retain ownership of computing infrastructure, his personal lessons, and more (No Priors on YouTube)",
+            "link": "https://www.techmeme.com/261222/p33#a261222p33",
+            "published": "Tue, 22 Dec 2026 12:50:02 -0500"
         },
         {
-            "title": "Claude Code's creator says \"we are entering the software singularity\" where \"software becomes faster to build than to plan\", signaling \"a general singularity\" (Boris Cherny/Boris Cherny's Blog)",
-            "link": "https://www.techmeme.com/261222/p15#a261222p15",
-            "published": "Tue, 22 Dec 2026 06:05:01 -0500"
+            "title": "Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)",
+            "link": "https://www.techmeme.com/261222/p32#a261222p32",
+            "published": "Tue, 22 Dec 2026 12:01:00 -0500"
         },
         {
-            "title": "Sources: Google is testing changes to AI Overviews and AI Mode to boost ad click-throughs, including experimenting with ad placement within AI Overviews answers (Wall Street Journal)",
-            "link": "https://www.techmeme.com/261222/p14#a261222p14",
-            "published": "Tue, 22 Dec 2026 06:02:29 -0500"
+            "title": "A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct (Sophia Cai/Politico)",
+            "link": "https://www.techmeme.com/261222/p31#a261222p31",
+            "published": "Tue, 22 Dec 2026 11:40:02 -0500"
         }
     ],
     "source_1": [
@@ -48,12 +48,22 @@
             "published": "Mon, 21 Dec 2026 16:06:33 +0000"
         },
         {
-            "title": "Nvidia\u2019s Board Tells Congress It Had to Bring Jensen Huang Back",
-            "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-            "published": "Mon, 21 Dec 2026 19:31:59 +0000"
+            "title": "The Chaos of Amazon Is Staring Right at Us",
+            "link": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
+            "published": "Tue, 22 Dec 2026 18:00:25 +0000"
         }
     ],
     "source_2": [
+        {
+            "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+            "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 17:21:29 GMT"
+        },
+        {
+            "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+            "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 11:56:42 GMT"
+        },
         {
             "title": "US passes bill to ban prediction market bets on death and war",
             "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
@@ -68,16 +78,6 @@
             "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
             "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
             "published": "Mon, 21 Dec 2026 20:46:23 GMT"
-        },
-        {
-            "title": "China vows measures against US laws to restrict AI chip exports",
-            "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-            "published": "Mon, 21 Dec 2026 15:54:41 GMT"
-        },
-        {
-            "title": "I asked an AI bot to make my phone calls. Here's what happened",
-            "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-            "published": "Sun, 20 Dec 2026 00:40:33 GMT"
         }
     ]
 }
