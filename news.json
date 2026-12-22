@@ -1,29 +1,29 @@
 {
     "techmeme": [
         {
-            "title": "Elon Musk confirms that X removed view counts from posts in its main feed and plans to remove \"all engagement metrics\" from the feed to reduce \"pixel noise\" (Kevin Dolak/The Hollywood Reporter)",
-            "link": "https://www.techmeme.com/261221/p43#a261221p43",
-            "published": "Mon, 21 Dec 2026 17:15:08 -0500"
+            "title": "The US FTC sues Roblox and its CEO for allegedly deceiving parents about the safety of its platform, especially its text and voice chat features (Jody Godoy/Reuters)",
+            "link": "https://www.techmeme.com/261221/p50#a261221p50",
+            "published": "Mon, 21 Dec 2026 22:25:01 -0500"
         },
         {
-            "title": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval (Justin Papp/CNBC)",
-            "link": "https://www.techmeme.com/261221/p42#a261221p42",
-            "published": "Mon, 21 Dec 2026 17:00:01 -0500"
+            "title": "The US Congress passes the Death Bets Act, banning prediction markets from offering bets that depend on someone's death, like war, sending it to Trump's desk (Osmond Chia/BBC)",
+            "link": "https://www.techmeme.com/261221/p49#a261221p49",
+            "published": "Mon, 21 Dec 2026 22:10:02 -0500"
         },
         {
-            "title": "OpenAI releases GPT-6.2 Cyber to select Daybreak customers, calling it its strongest model for finding exploits and patching bugs, even without source code (OpenAI)",
-            "link": "https://www.techmeme.com/261221/p41#a261221p41",
-            "published": "Mon, 21 Dec 2026 16:25:00 -0500"
+            "title": "An investigation that lured operatives to a GPS-tracked HDD in London finds hackers, likely China-backed, hijacked The Intercept's Signal tip line for months (Hewa)",
+            "link": "https://www.techmeme.com/261221/p48#a261221p48",
+            "published": "Mon, 21 Dec 2026 20:35:12 -0500"
         },
         {
-            "title": "Anthropic says it delayed Opus 5.6 to strengthen biology safeguards; it will reroute some bio, cyber, cryptography, and LLM pretraining requests to older models (Radhika Rajkumar/ZDNET)",
-            "link": "https://www.techmeme.com/261221/p40#a261221p40",
-            "published": "Mon, 21 Dec 2026 16:15:01 -0500"
+            "title": "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland (Ana Maria Constantin/The Next Web)",
+            "link": "https://www.techmeme.com/261221/p47#a261221p47",
+            "published": "Mon, 21 Dec 2026 18:55:01 -0500"
         },
         {
-            "title": "Meta launches Muse Network, letting users' Muse agents work with those of family, friends, and colleagues to compare calendars, coordinate plans, and more (Meta Newsroom)",
-            "link": "https://www.techmeme.com/261221/p39#a261221p39",
-            "published": "Mon, 21 Dec 2026 16:01:36 -0500"
+            "title": "Baltimore-based Apkudo, which uses AI to grade used phones and other devices for trade-in programs, announces $105M in funding, after last raising ~$38M in 2023 (Ana-Maria Stanciuc/The Next Web)",
+            "link": "https://www.techmeme.com/261221/p46#a261221p46",
+            "published": "Mon, 21 Dec 2026 18:30:00 -0500"
         }
     ],
     "source_1": [
@@ -35,7 +35,7 @@
         {
             "title": "Nvidia\u2019s Jensen Huang Tells Employees \u2018I Let You Down\u2019",
             "link": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
-            "published": "Mon, 21 Dec 2026 18:47:31 +0000"
+            "published": "Mon, 21 Dec 2026 18:47:32 +0000"
         },
         {
             "title": "Data Center Developers Bet Texas Democrats Won\u2019t Derail Them",
@@ -55,6 +55,16 @@
     ],
     "source_2": [
         {
+            "title": "US passes bill to ban prediction market bets on death and war",
+            "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 02:55:57 GMT"
+        },
+        {
+            "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+            "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 22:46:57 GMT"
+        },
+        {
             "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
             "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
             "published": "Mon, 21 Dec 2026 20:46:23 GMT"
@@ -65,19 +75,9 @@
             "published": "Mon, 21 Dec 2026 15:54:41 GMT"
         },
         {
-            "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-            "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-            "published": "Mon, 21 Dec 2026 14:53:39 GMT"
-        },
-        {
             "title": "I asked an AI bot to make my phone calls. Here's what happened",
             "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
             "published": "Sun, 20 Dec 2026 00:40:33 GMT"
-        },
-        {
-            "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-            "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-            "published": "Sat, 19 Dec 2026 23:05:29 GMT"
         }
     ]
 }
