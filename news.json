@@ -1,41 +1,46 @@
 {
     "techmeme": [
         {
-            "title": "Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills.sh's \"Hot\" list (JFrog Security Research)",
-            "link": "https://www.techmeme.com/261223/p2#a261223p2",
-            "published": "Wed, 23 Dec 2026 00:40:01 -0500"
+            "title": "Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net)",
+            "link": "https://www.techmeme.com/261223/p22#a261223p22",
+            "published": "Wed, 23 Dec 2026 09:50:00 -0500"
         },
         {
-            "title": "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues (Anthropic)",
-            "link": "https://www.techmeme.com/261223/p1#a261223p1",
-            "published": "Wed, 23 Dec 2026 00:10:01 -0500"
+            "title": "Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data (SemiAnalysis)",
+            "link": "https://www.techmeme.com/261223/p21#a261223p21",
+            "published": "Wed, 23 Dec 2026 09:35:01 -0500"
         },
         {
-            "title": "Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers' IT credentials (Carly Page/The Register)",
-            "link": "https://www.techmeme.com/261222/p55#a261222p55",
-            "published": "Tue, 22 Dec 2026 23:50:01 -0500"
+            "title": "Investigation: of 100+ businesses listed on Kalshi's promotional map, many never used the platform for commercial hedging; Kalshi cut the list from 325 to 27 (Bloomberg)",
+            "link": "https://www.techmeme.com/261223/p20#a261223p20",
+            "published": "Wed, 23 Dec 2026 08:15:53 -0500"
         },
         {
-            "title": "Chinese AI developers are adapting to US chip curbs and distillation crackdowns by shifting to Huawei and Alibaba chips and seeking real-world training data (Bloomberg)",
-            "link": "https://www.techmeme.com/261222/p54#a261222p54",
-            "published": "Tue, 22 Dec 2026 23:30:25 -0500"
+            "title": "Sources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia's disclosure delays; PwC audits Nvidia (Financial Times)",
+            "link": "https://www.techmeme.com/261223/p19#a261223p19",
+            "published": "Wed, 23 Dec 2026 07:55:02 -0500"
         },
         {
-            "title": "How AI researcher Andrew Gritsevskiy stumbled upon public open-source files with disguised references to restricted Nvidia AI chips used by Alibaba inside China (Stu Woo/Wall Street Journal)",
-            "link": "https://www.techmeme.com/261222/p53#a261222p53",
-            "published": "Tue, 22 Dec 2026 23:10:04 -0500"
+            "title": "An Emirati royal gives a 49% stake in Trump's World Liberty to a US trust, ending a $500M deal ahead of Democratic probes; the UAE says it \"encouraged\" the move (Wall Street Journal)",
+            "link": "https://www.techmeme.com/261223/p18#a261223p18",
+            "published": "Wed, 23 Dec 2026 07:30:42 -0500"
         }
     ],
     "source_1": [
+        {
+            "title": "Inside Elon Musk\u2019s Relationship With Jensen Huang",
+            "link": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
+            "published": "Wed, 23 Dec 2026 10:02:40 +0000"
+        },
         {
             "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
             "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
             "published": "Tue, 22 Dec 2026 21:00:05 +0000"
         },
         {
-            "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
-            "link": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
-            "published": "Tue, 22 Dec 2026 15:54:21 +0000"
+            "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+            "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+            "published": "Wed, 23 Dec 2026 01:11:17 +0000"
         },
         {
             "title": "The Chaos of Amazon Is Staring Right at Us",
@@ -43,17 +48,22 @@
             "published": "Tue, 22 Dec 2026 20:01:47 +0000"
         },
         {
-            "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-            "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-            "published": "Mon, 21 Dec 2026 16:06:33 +0000"
-        },
-        {
-            "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
-            "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
-            "published": "Wed, 23 Dec 2026 01:11:17 +0000"
+            "title": "Are We Starting to Talk Like Chatbots?",
+            "link": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+            "published": "Wed, 23 Dec 2026 10:02:16 +0000"
         }
     ],
     "source_2": [
+        {
+            "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+            "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 12:36:17 GMT"
+        },
+        {
+            "title": "Why new US chip controls will be all but impossible to enforce",
+            "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 09:57:01 GMT"
+        },
         {
             "title": "Why TV prices are beating inflation",
             "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
@@ -68,16 +78,6 @@
             "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
             "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
             "published": "Tue, 22 Dec 2026 11:56:42 GMT"
-        },
-        {
-            "title": "US passes bill to ban prediction market bets on death and war",
-            "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-            "published": "Tue, 22 Dec 2026 02:55:57 GMT"
-        },
-        {
-            "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-            "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-            "published": "Mon, 21 Dec 2026 22:46:57 GMT"
         }
     ]
 }
