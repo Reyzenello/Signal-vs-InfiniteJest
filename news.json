@@ -1,29 +1,29 @@
 {
     "techmeme": [
         {
-            "title": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias/Financial Times)",
-            "link": "https://www.techmeme.com/261224/p12#a261224p12",
-            "published": "Thu, 24 Dec 2026 02:55:02 -0500"
+            "title": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)",
+            "link": "https://www.techmeme.com/261224/p20#a261224p20",
+            "published": "Thu, 24 Dec 2026 12:15:01 -0500"
         },
         {
-            "title": "How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins (Wall Street Journal)",
-            "link": "https://www.techmeme.com/261224/p11#a261224p11",
-            "published": "Thu, 24 Dec 2026 02:40:01 -0500"
+            "title": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)",
+            "link": "https://www.techmeme.com/261224/p19#a261224p19",
+            "published": "Thu, 24 Dec 2026 11:10:01 -0500"
         },
         {
-            "title": "A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale (Anthropic)",
-            "link": "https://www.techmeme.com/261224/p10#a261224p10",
-            "published": "Thu, 24 Dec 2026 02:30:01 -0500"
+            "title": "US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths (Ari Hawkins/Politico)",
+            "link": "https://www.techmeme.com/261224/p18#a261224p18",
+            "published": "Thu, 24 Dec 2026 09:30:02 -0500"
         },
         {
-            "title": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)",
-            "link": "https://www.techmeme.com/261224/p9#a261224p9",
-            "published": "Thu, 24 Dec 2026 02:25:03 -0500"
+            "title": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)",
+            "link": "https://www.techmeme.com/261224/p17#a261224p17",
+            "published": "Thu, 24 Dec 2026 08:30:00 -0500"
         },
         {
-            "title": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)",
-            "link": "https://www.techmeme.com/261224/p8#a261224p8",
-            "published": "Thu, 24 Dec 2026 02:20:01 -0500"
+            "title": "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face \u20ac100K/day fines (Toby Sterling/Reuters)",
+            "link": "https://www.techmeme.com/261224/p16#a261224p16",
+            "published": "Thu, 24 Dec 2026 07:05:06 -0500"
         }
     ],
     "source_1": [
@@ -49,15 +49,20 @@
         },
         {
             "title": "Have You Found These Features in Your Phone\u2019s Web Browser?",
-            "link": "https://www.nytimes.com/2026/12/24/technology/personaltech/have-you-found-these-features-in-your-phones-web-browser.html",
-            "published": "Thu, 24 Dec 2026 10:02:21 +0000"
+            "link": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
+            "published": "Thu, 24 Dec 2026 10:02:22 +0000"
         }
     ],
     "source_2": [
         {
-            "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+            "title": "Sale of Meta smart glasses banned in Netherlands",
+            "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 16:40:54 GMT"
+        },
+        {
+            "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
             "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-            "published": "Wed, 23 Dec 2026 23:54:02 GMT"
+            "published": "Thu, 24 Dec 2026 12:52:12 GMT"
         },
         {
             "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -73,11 +78,6 @@
             "title": "Why TV prices are beating inflation",
             "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
             "published": "Wed, 23 Dec 2026 00:01:37 GMT"
-        },
-        {
-            "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-            "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-            "published": "Tue, 22 Dec 2026 17:21:29 GMT"
         }
     ]
 }
