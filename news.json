@@ -1,29 +1,29 @@
 {
     "techmeme": [
         {
-            "title": "Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks (Sarah Perez/TechCrunch)",
-            "link": "https://www.techmeme.com/261223/p30#a261223p30",
-            "published": "Wed, 23 Dec 2026 16:05:03 -0500"
+            "title": "Larry Ellison's net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 (Alicia Park/Forbes)",
+            "link": "https://www.techmeme.com/261223/p39#a261223p39",
+            "published": "Wed, 23 Dec 2026 21:10:01 -0500"
         },
         {
-            "title": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
-            "link": "https://www.techmeme.com/261223/p29#a261223p29",
-            "published": "Wed, 23 Dec 2026 14:25:01 -0500"
+            "title": "The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10 (Reuters)",
+            "link": "https://www.techmeme.com/261223/p38#a261223p38",
+            "published": "Wed, 23 Dec 2026 20:20:01 -0500"
         },
         {
-            "title": "Sources: DAZN, valued at \u00a316B in August, is exploring options including a sale, a merger, or an IPO; source: DAZN and Disney are in commercial partnership talks (Reuters)",
-            "link": "https://www.techmeme.com/261223/p28#a261223p28",
-            "published": "Wed, 23 Dec 2026 13:55:01 -0500"
+            "title": "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures (Alejandro Serrano/The Texas Tribune)",
+            "link": "https://www.techmeme.com/261223/p37#a261223p37",
+            "published": "Wed, 23 Dec 2026 19:45:01 -0500"
         },
         {
-            "title": "SpaceX says it found extensive unauthorized drone use on Starlink in Ukraine, much of it via retail units rather than military terminals allowed by its contract (Akash Sriram/Reuters)",
-            "link": "https://www.techmeme.com/261223/p27#a261223p27",
-            "published": "Wed, 23 Dec 2026 12:25:01 -0500"
+            "title": "A letter shows the SEC pressed Anthropic to use \"super intelligence\", Trump's preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post)",
+            "link": "https://www.techmeme.com/261223/p36#a261223p36",
+            "published": "Wed, 23 Dec 2026 19:25:00 -0500"
         },
         {
-            "title": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)",
-            "link": "https://www.techmeme.com/261223/p26#a261223p26",
-            "published": "Wed, 23 Dec 2026 12:05:13 -0500"
+            "title": "Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 (Shinhye Kang/Bloomberg)",
+            "link": "https://www.techmeme.com/261223/p35#a261223p35",
+            "published": "Wed, 23 Dec 2026 18:50:01 -0500"
         }
     ],
     "source_1": [
@@ -48,12 +48,17 @@
             "published": "Wed, 23 Dec 2026 17:20:31 +0000"
         },
         {
-            "title": "Google\u2019s A.I. Agent Has Arrived. Try These 5 Tasks.",
-            "link": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html",
-            "published": "Wed, 23 Dec 2026 20:11:55 +0000"
+            "title": "Xbox and Other Tech Outages? Maybe It\u2019s Time for an Analog Christmas.",
+            "link": "https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html",
+            "published": "Wed, 23 Dec 2026 22:11:46 +0000"
         }
     ],
     "source_2": [
+        {
+            "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+            "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 23:54:02 GMT"
+        },
         {
             "title": "Anthropic's internal AI agents could cheat safety controls, report says",
             "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
@@ -73,11 +78,6 @@
             "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
             "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
             "published": "Tue, 22 Dec 2026 17:21:29 GMT"
-        },
-        {
-            "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-            "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-            "published": "Tue, 22 Dec 2026 11:56:42 GMT"
         }
     ]
 }
