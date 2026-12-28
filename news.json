@@ -1,29 +1,29 @@
 {
     "techmeme": [
         {
-            "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
-            "link": "https://www.techmeme.com/261227/p14#a261227p14",
-            "published": "Sun, 27 Dec 2026 18:05:00 -0500"
+            "title": "Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi (Shikhar Gupta/CNBC)",
+            "link": "https://www.techmeme.com/261228/p2#a261228p2",
+            "published": "Mon, 28 Dec 2026 00:35:01 -0500"
         },
         {
-            "title": "Trump says he won't sign the chip export bill, which passed unanimously, because it does \"serious damage\" to US-China ties, but will let it move forward (Kevin Liptak/CNN)",
-            "link": "https://www.techmeme.com/261227/p13#a261227p13",
-            "published": "Sun, 27 Dec 2026 17:15:00 -0500"
+            "title": "Hong Kong's $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows; nine of this year's 10 largest listings are trading underwater (Sangmi Cha/Bloomberg)",
+            "link": "https://www.techmeme.com/261228/p1#a261228p1",
+            "published": "Mon, 28 Dec 2026 00:10:00 -0500"
         },
         {
-            "title": "Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan \"inevitable\", days after he said he'd sign it (Alex Isenstadt/Axios)",
-            "link": "https://www.techmeme.com/261227/p12#a261227p12",
-            "published": "Sun, 27 Dec 2026 15:45:00 -0500"
+            "title": "How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 (Sylvie Zhuang/CNN)",
+            "link": "https://www.techmeme.com/261227/p20#a261227p20",
+            "published": "Sun, 27 Dec 2026 23:30:01 -0500"
         },
         {
-            "title": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)",
-            "link": "https://www.techmeme.com/261227/p11#a261227p11",
-            "published": "Sun, 27 Dec 2026 15:15:00 -0500"
+            "title": "ByteDance is betting on microdramas to be its next global hit; Sensor Tower: its PineDrama app has hit 144M downloads and 50M MAUs since its January launch (Juro Osawa/The Information)",
+            "link": "https://www.techmeme.com/261227/p19#a261227p19",
+            "published": "Sun, 27 Dec 2026 22:55:01 -0500"
         },
         {
-            "title": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer)",
-            "link": "https://www.techmeme.com/261227/p10#a261227p10",
-            "published": "Sun, 27 Dec 2026 13:35:01 -0500"
+            "title": "Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing (Katie Silver/BBC)",
+            "link": "https://www.techmeme.com/261227/p18#a261227p18",
+            "published": "Sun, 27 Dec 2026 22:10:01 -0500"
         }
     ],
     "source_1": [
@@ -55,6 +55,16 @@
     ],
     "source_2": [
         {
+            "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+            "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 03:37:58 GMT"
+        },
+        {
+            "title": "Indian courts have more than 50 million pending cases - can AI help?",
+            "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 00:20:31 GMT"
+        },
+        {
             "title": "German voice actors who fear being dubbed out of existence by AI",
             "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
             "published": "Sat, 26 Dec 2026 00:15:05 GMT"
@@ -68,16 +78,6 @@
             "title": "Sale of Meta smart glasses banned in Netherlands",
             "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
             "published": "Thu, 24 Dec 2026 16:40:54 GMT"
-        },
-        {
-            "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-            "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 24 Dec 2026 12:52:12 GMT"
-        },
-        {
-            "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-            "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-            "published": "Wed, 23 Dec 2026 12:36:17 GMT"
         }
     ]
 }
