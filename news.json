@@ -1,6 +1,21 @@
 {
     "techmeme": [
         {
+            "title": "A look at Ohio State's bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal)",
+            "link": "https://www.techmeme.com/261229/p1#a261229p1",
+            "published": "Tue, 29 Dec 2026 02:10:01 -0500"
+        },
+        {
+            "title": "Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)",
+            "link": "https://www.techmeme.com/261228/p24#a261228p24",
+            "published": "Mon, 28 Dec 2026 22:45:01 -0500"
+        },
+        {
+            "title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
+            "link": "https://www.techmeme.com/261228/p23#a261228p23",
+            "published": "Mon, 28 Dec 2026 20:41:52 -0500"
+        },
+        {
             "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
             "link": "https://www.techmeme.com/261228/p22#a261228p22",
             "published": "Mon, 28 Dec 2026 19:50:32 -0500"
@@ -9,21 +24,6 @@
             "title": "An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)",
             "link": "https://www.techmeme.com/261228/p21#a261228p21",
             "published": "Mon, 28 Dec 2026 15:35:23 -0500"
-        },
-        {
-            "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)",
-            "link": "https://www.techmeme.com/261228/p20#a261228p20",
-            "published": "Mon, 28 Dec 2026 14:05:20 -0500"
-        },
-        {
-            "title": "Defense tech startups fear closures or consolidation as Pentagon's $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress (Politico)",
-            "link": "https://www.techmeme.com/261228/p19#a261228p19",
-            "published": "Mon, 28 Dec 2026 12:45:01 -0500"
-        },
-        {
-            "title": "Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey (Jennifer Pattison Tuohy/The Verge)",
-            "link": "https://www.techmeme.com/261228/p18#a261228p18",
-            "published": "Mon, 28 Dec 2026 11:40:01 -0500"
         }
     ],
     "source_1": [
@@ -55,6 +55,11 @@
     ],
     "source_2": [
         {
+            "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+            "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 01:44:59 GMT"
+        },
+        {
             "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
             "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
             "published": "Mon, 28 Dec 2026 03:37:58 GMT"
@@ -73,11 +78,6 @@
             "title": "China warns of global economic chaos over US chip law",
             "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
             "published": "Fri, 25 Dec 2026 14:01:20 GMT"
-        },
-        {
-            "title": "Sale of Meta smart glasses banned in Netherlands",
-            "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 24 Dec 2026 16:40:54 GMT"
         }
     ]
 }
