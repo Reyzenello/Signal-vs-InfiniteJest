@@ -1,56 +1,56 @@
 {
     "techmeme": [
         {
-            "title": "A look at Ohio State's bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal)",
-            "link": "https://www.techmeme.com/261229/p1#a261229p1",
-            "published": "Tue, 29 Dec 2026 02:10:01 -0500"
+            "title": "Claude Desktop's Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China (Axios)",
+            "link": "https://www.techmeme.com/261229/p13#a261229p13",
+            "published": "Tue, 29 Dec 2026 11:50:01 -0500"
         },
         {
-            "title": "Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)",
-            "link": "https://www.techmeme.com/261228/p24#a261228p24",
-            "published": "Mon, 28 Dec 2026 22:45:01 -0500"
+            "title": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)",
+            "link": "https://www.techmeme.com/261229/p12#a261229p12",
+            "published": "Tue, 29 Dec 2026 11:35:01 -0500"
         },
         {
-            "title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
-            "link": "https://www.techmeme.com/261228/p23#a261228p23",
-            "published": "Mon, 28 Dec 2026 20:41:52 -0500"
+            "title": "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted (Amar \u0106emanovi\u0107/CyberInsider)",
+            "link": "https://www.techmeme.com/261229/p11#a261229p11",
+            "published": "Tue, 29 Dec 2026 11:25:01 -0500"
         },
         {
-            "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
-            "link": "https://www.techmeme.com/261228/p22#a261228p22",
-            "published": "Mon, 28 Dec 2026 19:50:32 -0500"
+            "title": "Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data (Jeff Stone/Bloomberg)",
+            "link": "https://www.techmeme.com/261229/p10#a261229p10",
+            "published": "Tue, 29 Dec 2026 11:05:00 -0500"
         },
         {
-            "title": "An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)",
-            "link": "https://www.techmeme.com/261228/p21#a261228p21",
-            "published": "Mon, 28 Dec 2026 15:35:23 -0500"
+            "title": "Anthropic's Addy Osmani apologizes for Claude's \"system fingerprinting\", says its code was \"broader than it needed to be\", and vows stronger pre-release reviews (Addy Osmani/@addyosmani)",
+            "link": "https://www.techmeme.com/261229/p9#a261229p9",
+            "published": "Tue, 29 Dec 2026 10:50:26 -0500"
         }
     ],
     "source_1": [
         {
-            "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-            "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-            "published": "Sat, 26 Dec 2026 15:31:46 +0000"
+            "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+            "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+            "published": "Tue, 29 Dec 2026 16:48:41 +0000"
         },
         {
-            "title": "How Super Micro, Nvidia\u2019s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-            "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
-            "published": "Sat, 26 Dec 2026 15:35:16 +0000"
+            "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+            "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+            "published": "Tue, 29 Dec 2026 16:27:25 +0000"
         },
         {
-            "title": "Google\u2019s A.I. Agent Has Arrived. Try These 5 Tasks.",
-            "link": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html",
-            "published": "Wed, 23 Dec 2026 20:11:55 +0000"
-        },
-        {
-            "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
-            "link": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
-            "published": "Mon, 28 Dec 2026 18:18:04 +0000"
+            "title": "What to Know About Elizabeth Holmes\u2019s New Legal Fight",
+            "link": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-theranos-court.html",
+            "published": "Tue, 29 Dec 2026 10:01:50 +0000"
         },
         {
             "title": "The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing",
             "link": "https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html",
             "published": "Mon, 28 Dec 2026 17:08:17 +0000"
+        },
+        {
+            "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
+            "link": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
+            "published": "Mon, 28 Dec 2026 18:18:04 +0000"
         }
     ],
     "source_2": [
