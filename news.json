@@ -1,56 +1,56 @@
 {
     "techmeme": [
         {
-            "title": "Claude Desktop's Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China (Axios)",
-            "link": "https://www.techmeme.com/261229/p13#a261229p13",
-            "published": "Tue, 29 Dec 2026 11:50:01 -0500"
+            "title": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
+            "link": "https://www.techmeme.com/261229/p22#a261229p22",
+            "published": "Tue, 29 Dec 2026 17:25:02 -0500"
         },
         {
-            "title": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)",
-            "link": "https://www.techmeme.com/261229/p12#a261229p12",
-            "published": "Tue, 29 Dec 2026 11:35:01 -0500"
+            "title": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom's Hardware)",
+            "link": "https://www.techmeme.com/261229/p21#a261229p21",
+            "published": "Tue, 29 Dec 2026 17:10:01 -0500"
         },
         {
-            "title": "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted (Amar \u0106emanovi\u0107/CyberInsider)",
-            "link": "https://www.techmeme.com/261229/p11#a261229p11",
-            "published": "Tue, 29 Dec 2026 11:25:01 -0500"
+            "title": "A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures (Douglas Gillison/Reuters)",
+            "link": "https://www.techmeme.com/261229/p20#a261229p20",
+            "published": "Tue, 29 Dec 2026 17:00:46 -0500"
         },
         {
-            "title": "Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data (Jeff Stone/Bloomberg)",
-            "link": "https://www.techmeme.com/261229/p10#a261229p10",
-            "published": "Tue, 29 Dec 2026 11:05:00 -0500"
+            "title": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password (glib*hit)",
+            "link": "https://www.techmeme.com/261229/p19#a261229p19",
+            "published": "Tue, 29 Dec 2026 16:50:00 -0500"
         },
         {
-            "title": "Anthropic's Addy Osmani apologizes for Claude's \"system fingerprinting\", says its code was \"broader than it needed to be\", and vows stronger pre-release reviews (Addy Osmani/@addyosmani)",
-            "link": "https://www.techmeme.com/261229/p9#a261229p9",
-            "published": "Tue, 29 Dec 2026 10:50:26 -0500"
+            "title": "At an event this summer, Alexandr Wang said AI will create \"incredible abundance\", build better businesses than humans, show \"capitalism is a false aim\", more (Cade Metz/New York Times)",
+            "link": "https://www.techmeme.com/261229/p18#a261229p18",
+            "published": "Tue, 29 Dec 2026 16:15:04 -0500"
         }
     ],
     "source_1": [
         {
+            "title": "At Private Retreat, Meta A.I. Chief Called Humans \u2018Retards\u2019 Whom A.I. Will Supplant",
+            "link": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+            "published": "Tue, 29 Dec 2026 22:24:29 +0000"
+        },
+        {
             "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
             "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-            "published": "Tue, 29 Dec 2026 16:48:41 +0000"
+            "published": "Tue, 29 Dec 2026 21:30:47 +0000"
+        },
+        {
+            "title": "Judge Sets Next Steps in Elizabeth Holmes\u2019s Attempt to Overturn Sentence",
+            "link": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html",
+            "published": "Tue, 29 Dec 2026 19:40:21 +0000"
         },
         {
             "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
             "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-            "published": "Tue, 29 Dec 2026 16:27:25 +0000"
+            "published": "Tue, 29 Dec 2026 21:31:26 +0000"
         },
         {
-            "title": "What to Know About Elizabeth Holmes\u2019s New Legal Fight",
-            "link": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-theranos-court.html",
-            "published": "Tue, 29 Dec 2026 10:01:50 +0000"
-        },
-        {
-            "title": "The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing",
-            "link": "https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html",
-            "published": "Mon, 28 Dec 2026 17:08:17 +0000"
-        },
-        {
-            "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
-            "link": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
-            "published": "Mon, 28 Dec 2026 18:18:04 +0000"
+            "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
+            "link": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+            "published": "Tue, 29 Dec 2026 19:17:00 +0000"
         }
     ],
     "source_2": [
