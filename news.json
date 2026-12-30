@@ -1,36 +1,36 @@
 {
     "techmeme": [
         {
-            "title": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW (Pranav Mathur/Reuters)",
-            "link": "https://www.techmeme.com/261230/p21#a261230p21",
-            "published": "Wed, 30 Dec 2026 08:30:01 -0500"
+            "title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters)",
+            "link": "https://www.techmeme.com/261230/p29#a261230p29",
+            "published": "Wed, 30 Dec 2026 14:05:00 -0500"
         },
         {
-            "title": "Christopher Curry, co-founder of Acorn Computers, which built the first ARM processor and helped establish Arm Holdings as a spinoff, died on December 5 at 80 (Mick O'Hare/The Guardian)",
-            "link": "https://www.techmeme.com/261230/p20#a261230p20",
-            "published": "Wed, 30 Dec 2026 08:05:01 -0500"
+            "title": "Trump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual's death (Cassandra Dumay/Politico)",
+            "link": "https://www.techmeme.com/261230/p28#a261230p28",
+            "published": "Wed, 30 Dec 2026 12:05:00 -0500"
         },
         {
-            "title": "Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images (Qwen)",
-            "link": "https://www.techmeme.com/261230/p19#a261230p19",
-            "published": "Wed, 30 Dec 2026 07:35:01 -0500"
+            "title": "Mozilla's CEO says Firefox gained 8M+ users from EU DMA choice screens and lost 1M to a Windows 11 prompt pushing Edge; Mozilla aims for $800M+ in 2027 revenue (Jim Edwards/Fortune)",
+            "link": "https://www.techmeme.com/261230/p27#a261230p27",
+            "published": "Wed, 30 Dec 2026 11:40:04 -0500"
         },
         {
-            "title": "US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up (Redwood Research)",
-            "link": "https://www.techmeme.com/261230/p18#a261230p18",
-            "published": "Wed, 30 Dec 2026 07:15:00 -0500"
+            "title": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's (New York Times)",
+            "link": "https://www.techmeme.com/261230/p26#a261230p26",
+            "published": "Wed, 30 Dec 2026 10:45:00 -0500"
         },
         {
-            "title": "Sources and docs detail the end of Jensen Huang and Alice Huang's affair, as the US and Singapore probed Megaspeed; Jensen left Trump's Beijing trip to meet her (New York Times)",
-            "link": "https://www.techmeme.com/261230/p17#a261230p17",
-            "published": "Wed, 30 Dec 2026 06:30:07 -0500"
+            "title": "India's Enforcement Directorate accuses local crypto exchange CoinSwitch of conducting ~$5B in cross-border transactions in violation of foreign exchange laws (Shaurya Malwa/CoinDesk)",
+            "link": "https://www.techmeme.com/261230/p25#a261230p25",
+            "published": "Wed, 30 Dec 2026 10:35:02 -0500"
         }
     ],
     "source_1": [
         {
-            "title": "At Private Retreat, Meta A.I. Chief Called Humans \u2018Retards\u2019 Whom A.I. Will Supplant",
-            "link": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-            "published": "Tue, 29 Dec 2026 22:24:29 +0000"
+            "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
+            "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+            "published": "Wed, 30 Dec 2026 10:18:27 +0000"
         },
         {
             "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
@@ -38,22 +38,32 @@
             "published": "Wed, 30 Dec 2026 10:17:27 +0000"
         },
         {
-            "title": "Judge Sets Next Steps in Elizabeth Holmes\u2019s Attempt to Overturn Sentence",
-            "link": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html",
-            "published": "Tue, 29 Dec 2026 19:40:21 +0000"
+            "title": "How Elon Musk Copied Anthropic\u2019s A.I. and Got Caught",
+            "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+            "published": "Wed, 30 Dec 2026 18:35:08 +0000"
         },
         {
-            "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-            "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-            "published": "Tue, 29 Dec 2026 21:31:26 +0000"
+            "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+            "link": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+            "published": "Wed, 30 Dec 2026 19:02:34 +0000"
         },
         {
-            "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
-            "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-            "published": "Wed, 30 Dec 2026 10:18:27 +0000"
+            "title": "At Private Retreat, Meta A.I. Chief Called Humans \u2018Retards\u2019 Whom A.I. Will Supplant",
+            "link": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+            "published": "Tue, 29 Dec 2026 22:24:29 +0000"
         }
     ],
     "source_2": [
+        {
+            "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+            "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 18:02:06 GMT"
+        },
+        {
+            "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+            "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 15:32:19 GMT"
+        },
         {
             "title": "Google says cutting-edge AI code stolen in Christmas hack",
             "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
@@ -68,16 +78,6 @@
             "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
             "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
             "published": "Mon, 28 Dec 2026 03:37:58 GMT"
-        },
-        {
-            "title": "Indian courts have more than 50 million pending cases - can AI help?",
-            "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-            "published": "Mon, 28 Dec 2026 00:20:31 GMT"
-        },
-        {
-            "title": "German voice actors who fear being dubbed out of existence by AI",
-            "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-            "published": "Sat, 26 Dec 2026 00:15:05 GMT"
         }
     ]
 }
