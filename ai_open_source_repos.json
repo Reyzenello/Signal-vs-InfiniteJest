@@ -12,16 +12,16 @@
         "description": "The first open-source Artificial Narrow Intelligence generalist agentic framework Computer-Using-Agent that fully operates graphical-user-interfaces (GUIs) by using only natural language. Uses Visualization-of-Thought and Chain-of-Thought reasoning to elicit spatial reasoning and perception, emulates, plans and simulates synthetic HID interactions."
     },
     {
-        "name": "AI-Resources-Central",
-        "full_name": "CoderSJX/AI-Resources-Central",
-        "html_url": "https://github.com/CoderSJX/AI-Resources-Central",
-        "description": " Bringing together outstanding artificial intelligence (AI) open source projects from around the world. "
-    },
-    {
         "name": "taranis-ai",
         "full_name": "taranis-ai/taranis-ai",
         "html_url": "https://github.com/taranis-ai/taranis-ai",
         "description": "Taranis AI is an advanced Open-Source Intelligence (OSINT) tool, leveraging Artificial Intelligence to revolutionize information gathering and situational analysis."
+    },
+    {
+        "name": "AI-Resources-Central",
+        "full_name": "CoderSJX/AI-Resources-Central",
+        "html_url": "https://github.com/CoderSJX/AI-Resources-Central",
+        "description": " Bringing together outstanding artificial intelligence (AI) open source projects from around the world. "
     },
     {
         "name": "PIXIU",
